@@ -1,7 +1,7 @@
 // 축제 일정 + AI 답 + 확인한 소식 → dist/ (정적 HTML)
 import { readFile, writeFile, mkdir, rm, cp } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { md, wd, hr, aliases, findIn, squash, iso, stale, shutThen, thick, GROW } from '../src/logic.js';
+import { md, wd, hr, aliases, findIn, squash, iso, stale, shutThen, thick, GROW, term } from '../src/logic.js';
 import { plan, cta, pages, ICONS } from './touch.mjs';
 const at = (p) => new URL(`../${p}`, import.meta.url); const read = async (p) => JSON.parse(await readFile(at(p), 'utf8').catch(() => 'null'));
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`); const SITE = (process.env.SITE_URL || '').replace(/\/$/, '');
@@ -31,12 +31,12 @@ await writeFile(at('src/data.js'), `export const META=${JSON.stringify({ at: fes
 const files = ['app.js', 'art.js', 'logic.js', 'map.js', 'boot.js', 'ice.js', 'touch.js', 'feel.js', 'data.js', 'style.css', 'title.woff2', 'title-latin.woff2']; for (const f of files) await cp(at(`src/${f}`), at(`dist/${f}`));
 const h = createHash('sha1'); for (const f of files) h.update(await readFile(at(`src/${f}`))); const ver = h.digest('hex').slice(0, 10); await writeFile(at('dist/sw.js'), (await readFile(at('src/sw.js'), 'utf8')).replace('__VER__', ver));
 const tpl = await readFile(at('src/page.html'), 'utf8'); const urls = [];
-const when = (f) => `${md(f.s)} ~ ${md(f.e)}`; const time = (f) => (f.h ? `, ${hr(f.h[0])}부터 ${hr(f.h[1])}까지` : '');
+const when = (f) => term(f); const time = (f) => (f.at ? `, ${f.at}` : f.h ? `, ${hr(f.h[0])}부터 ${hr(f.h[1])}까지` : '');
 const q = (s) => `https://www.genrank.com/ko-kr/q/${encodeURIComponent(s)}`;
 const src = (slug, t = '출처 GenRank.com') => `<a href="${q(slug)}">${t}</a>`;
 const wrong = F.filter((f) => f.old); const ids = new Map(F.map((f) => [f.id, f]));
 const told = ans.all.map((a) => ({ ...a, shut: shutThen(a, ids) })).sort((a, b) => !!b.shut.length - !!a.shut.length || b.week.localeCompare(a.week)); const shutN = told.filter((a) => a.shut.length).length;
-const names = (L) => L.map((f) => `${f.n}(${md(f.s)}부터)`).join(', '); const top = [...new Map(told.map((a) => [a.slug, a.q]))].map(([slug, t]) => ({ slug, q: t, n: told.filter((a) => a.slug === slug).length })).sort((a, b) => b.n - a.n).slice(0, 3);
+const names = (L) => L.map((f) => `${f.n}(${f.tba ? '날짜 미정' : f.e < today ? `${md(f.e)}에 끝남` : `${md(f.s)}부터`})`).join(', '); const top = [...new Map(told.map((a) => [a.slug, a.q]))].map(([slug, t]) => ({ slug, q: t, n: told.filter((a) => a.slug === slug).length })).sort((a, b) => b.n - a.n).slice(0, 3);
 // AI 답 한 편이 사람 한 명. 누르면 그 답이 권한 곳 가운데 그 주에 안 열던 축제를 보여 준다
 const crowdHtml = told.length ? `<section class="in crowd"><h2>축제를 권한 AI 답 ${told.length}편 중 ${shutN}편에, 그 주엔 안 여는 축제가 섞여 있었어요</h2><p>한 명이 AI 답 한 편이에요. 빨간 사람을 누르면 어디서 헛걸음했을지 나와요.</p><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="no" viewBox="0 0 24 34"><circle cx="12" cy="8" r="6"/><path d="M5 33V20q0-5 7-5t7 5V33h-5v-7h-4v7Z"/></symbol><symbol id="yes" viewBox="0 0 24 34"><circle cx="12" cy="8" r="6"/><path d="M1 7l3-1 4 9h8l4-9 3 1-4 13v13h-5v-7h-4v7H5V20Z"/></symbol></svg><div class="folk">${told.map((a) => `<a class="${a.shut.length ? 'no' : 'yes'}" href="__R__q/${a.slug}/" aria-label="${esc(a.model)}, ${md(a.week)} 주 답" data-slug="${esc(a.slug)}" data-head="${esc(`${a.model}, ${md(a.week)} 주 답`)}" data-q="${esc(a.q)}" data-t="${esc(a.shut.length ? `그 주엔 안 여는 곳: ${names(a.shut)}` : '권한 축제가 모두 그 주에 열렸어요.')}"><svg aria-hidden="true"><use href="#${a.shut.length ? 'no' : 'yes'}"/></svg></a>`).join('')}</div><div class="who" role="status"></div><p class="from">${md(ans.latest)} 주까지 4주 치. 답이 나온 주와 지금 일정을 견줬어요. 질문: ${top.map((x) => `<a href="${q(x.slug)}">${esc(x.q)}</a>`).join(', ')}. 출처: GenRank.com</p></section>` : '';
 const aiHtml = (f) => (f.ai || []).map((x) => `<li>${x.old ? '<b class="oldday">바뀌기 전 날짜</b> ' : ''}${esc(x.quote)}<small>${esc(x.model)}, ${md(x.week)} 주 답. ${src(x.slug)}</small></li>`).join('') || '<li>최근 4주 동안 이 축제를 권한 AI 답은 없었어요.</li>';
@@ -57,7 +57,7 @@ const fill = (f, first) => app.replace('__SAY__', () => `<h2>${esc(f.n)}</h2><p>
 const og = (f) => `og-${f.art}.png`;
 await put('', { title: '지금 가도 돼요? | AI가 추천한 축제, 그날 여는지', desc: `AI가 추천한 축제가 그날 정말 여는지 봅니다. 미뤄졌는지, 일부만 여는지, 언제 가면 되는지. 전국 축제 ${F.length}곳.`, body: fill(F[0], true) });
 for (const f of F) {
-  const ld = { '@context': 'https://schema.org', '@type': 'Event', name: f.n, startDate: f.s, endDate: f.e, eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', location: { '@type': 'Place', name: f.p, address: f.p, geo: { '@type': 'GeoCoordinates', latitude: f.lat, longitude: f.lng } } };
+  const ld = f.tba || f.dow ? undefined : { '@context': 'https://schema.org', '@type': 'Event', name: f.n, startDate: f.s, endDate: f.e, eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', location: { '@type': 'Place', name: f.p, address: f.p, geo: { '@type': 'GeoCoordinates', latitude: f.lat, longitude: f.lng } } };
   await put(`f/${f.slug}/`, { f: f.id, ld, og: og(f), title: `${f.n}, 지금 가도 돼요? (${when(f)})`, desc: `${f.p} ${f.n}. ${when(f)}${time(f)}. ${f.news?.why || '그날 여는지, 끝났는지 확인하세요.'}`, body: fill(f) });
 }
 for (const m of new Set(told.map((a) => a.model))) { // AI마다 한 쪽

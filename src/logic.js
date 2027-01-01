@@ -24,19 +24,25 @@ export function findIn(text, list) {
   return hit;
 }
 
+// 요일마다 여는 공연(dow)은 그 요일이거나 더해 둔 날(plus)에만 연다
+export const onDay = (f, d) => !f.dow || f.dow.includes(new Date(`${d}T12:00Z`).getUTCDay()) || !!f.plus?.includes(d);
+export const term = (f) => f.tba || f.rule || (f.s === f.e ? `${f.s < '2027' ? '2026년 ' : ''}${md(f.s)}` : `${f.e < '2026-12' ? '2026년 ' : ''}${md(f.s)} ~ ${md(f.e)}`);
 // 그날 여는지. now는 { today, hour }
 export function see(f, d, now) {
   if (f.gone) return { k: 'wait', big: '확인이 필요해요', sub: '공식 목록에서 빠졌어요' };
+  if (f.tba) return { k: 'wait', big: '날짜가 아직이에요', sub: f.tba };
   if (d < f.s) return { k: 'wait', big: '아직 안 열어요', sub: `${md(f.s)} ${wd(f.s)}요일에 열 예정` };
   if (d > f.e) return { k: 'over', big: '끝났어요', sub: `${md(f.e)}에 마쳤어요` };
+  if (!onDay(f, d)) return { k: 'wait', big: '이날은 쉬어요', sub: `${f.rule}에 해요` };
   if (f.h && d === now.today && now.hour >= f.h[1]) return { k: 'over', big: '오늘은 닫았어요', sub: `${hr(f.h[1])}까지 열어요` };
   if (f.news?.stop) return { k: 'part', big: '일부만 열어요', sub: f.news.sub || '쉬는 프로그램이 있어요' };
   if (f.ice && f.s > now.today) return { k: 'maybe', big: '열 예정이에요', sub: '얼음이 얼어야 확정돼요' };
-  return { k: 'open', big: '열어요', sub: f.h ? `${hr(f.h[0])}부터 ${hr(f.h[1])}까지` : '여는 시간은 확인하세요' };
+  return { k: 'open', big: '열어요', sub: f.at || f.h ? f.at || `${hr(f.h[0])}부터 ${hr(f.h[1])}까지` : '여는 시간은 확인하세요' };
 }
 
 // 이름과 주소로 그림과 갈래를 고른다
 const RULES = [
+  [/드론/, 'dr', '드론과 불꽃', ['#16224f'], 1], [/불꽃/, 'fw', '드론과 불꽃', ['#1b1f45', '#2a1b4f'], 1],
   [/곶감|감축제/, 'gm', '먹거리', ['#ffe2a8', '#cdeccb']], [/군밤|알밤|밤축제/, 'bm', '먹거리', ['#f6b27a']],
   [/라이트|미디어|광화문/, 'gt', '빛', ['#2a2350'], 1], [/(?:해운대|광안|바다|해변|온천천).*(?:빛|불빛)/, 'wh', '빛', ['#0f2f4f', '#15325e'], 1],
   [/트리|별빛|겨울빛|조명/, 'hp', '빛', ['#123f4a', '#3b1f4f'], 1], [/빛|등불|연등|유등|불꽃/, 'se', '빛', ['#1d2452', '#1b3a45'], 1],
