@@ -1,1 +1,2 @@
-{"name":"jigeum","version":"1.0.0","private":true,"type":"module","engines":{"node":">=22"},"scripts":{"festivals":"node scripts/festivals.mjs","answers":"node scripts/answers.mjs","build":"node scripts/build.mjs","test":"node --test"}}
+{"name":"jigeum","version":"1.0.0","private":true,"type":"module","engines":{"node":">=22"},"scripts":{"festivals":"node scripts/festivals.mjs","weather": "node scripts/weather.mjs",
+    "answers":"node scripts/answers.mjs","build":"node scripts/build.mjs","test":"node --test"}}

@@ -1,0 +1,4 @@
+[
+{"match": "얼음나라화천 산천어축제", "river": "화천천", "lat": 38.1, "lng": 127.7, "seen": "2026-12-31", "cm": [9, 11], "need": 25, "src": ["쿠키뉴스, 화천군이 잰 두께", "https://www.kukinews.com/article/view/kuk202612310099"], "needSrc": "강원특별자치도 자연환경연구원이 권고하는 두께"},
+{"match": "평창송어축제", "river": "오대천", "lat": 37.63, "lng": 128.56, "seen": "2026-12-11", "cm": [0, 0], "need": 30, "src": ["농민신문, 아직 얼지 않은 오대천", "https://www.nongmin.com/article/20261211500121"], "needSrc": "평창송어축제위원회가 말한 두께", "needLink": "https://news.jkn.co.kr/post/1170651"}
+]

@@ -95,10 +95,19 @@ export function daysNear(line, al) {
 export const shutThen = (a, byId) => { const end = addDays(a.week, 6); return a.ids.map((i) => byId.get(i)).filter((f) => f && (f.s > end || f.e < a.week)); };
 // 담아 둔 축제가 지난번과 달라졌는지
 export const changed = (k, f) => (!f || f.gone ? '공식 목록에서 빠졌어요. 전화로 확인하세요.' : k.s !== f.s || k.e !== f.e ? `날짜가 바뀌었어요. ${md(k.s)} ~ ${md(k.e)}에서 ${md(f.s)} ~ ${md(f.e)}로요.` : !k.stop && f.news?.stop ? `쉬는 프로그램이 생겼어요. ${f.news.stop}` : '');
+// 강 얼음 두께(cm) 어림. 잰 날 두께에서 시작해 그 뒤 추위를 더한다: h = √(h0² + a²·추위).
+// 추위는 하루 평균 영하 기온을 더한 값(영상이면 뺀다). a는 화천천을 잰 기사 네 건을 거꾸로 풀어 얻은 가장 작은 값과 큰 값
+export const GROW = [1.4, 3.3];
+export function thick(x, temps, d) {
+  let cold = 0; for (let t = addDays(x.seen, 1); t < d; t = addDays(t, 1)) { if (typeof temps[t] !== 'number') return null; cold = Math.max(0, cold - temps[t]); }
+  return GROW.map((a, i) => Math.round(Math.sqrt(x.cm[i] ** 2 + a * a * cold) * 10) / 10);
+}
+// 얼음 상태를 살피라고 말한 답
+export const ICY = /결빙|두께|얼음\s?(?:상태|상황|판 상태|여건)|얼음이\s?(?:얼|덜|충분|녹|얇)|얼지 않|(?:날씨|기온|기상)[^.\n]{0,12}(?:따라|변동|바뀔|취소|연기)/;
 // 바뀌기 전 여는 날을 적고 바뀐 날은 적지 않은 답
 export const stale = (said, f) => { const k = (d) => `${+d.slice(5, 7)}-${+d.slice(8)}`; return f.was && f.was.s !== f.s ? said.filter((x) => x.days?.includes(k(f.was.s)) && !x.days.includes(k(f.s))) : []; };
 export function readAnswers(results, list) {
-  const said = {}; const all = []; const stat = { answers: 0, festival: 0, dated: 0 };
+  const said = {}; const all = []; const stat = { answers: 0, festival: 0, dated: 0, ice: 0, icy: 0 };
   for (const r of results) for (const a of r.responses || []) {
     if (a.status !== 'ok' || !a.response_text) continue; stat.answers += 1;
     const lines = a.response_text.split('\n'); const model = r.models?.find((m) => m.model_id === a.model_id)?.name || a.model_id;
@@ -108,7 +117,7 @@ export function readAnswers(results, list) {
       const line = lines.find((l) => f.al.some((x) => squash(l).includes(x))) || ''; const has = DATE.test(line); dated ||= has; const q = plain(line);
       (said[f.id] ||= []).push({ week: r.week_start, slug: r.question.slug, q: r.question.text, model, dated: has, days: daysNear(line, f.al), quote: q.length > 90 ? `${q.slice(0, 88)}…` : q });
     }
-    stat.festival += 1; if (dated) stat.dated += 1;
+    stat.festival += 1; if (hit.some((f) => ['얼음나라화천 산천어축제', '평창송어축제'].includes(f.n))) { stat.ice += 1; if (ICY.test(a.response_text)) stat.icy += 1; } if (dated) stat.dated += 1;
     all.push({ week: r.week_start, slug: r.question.slug, q: r.question.text, model, dated, ids: hit.map((f) => f.id) });
   }
   return { said, all, stat };
