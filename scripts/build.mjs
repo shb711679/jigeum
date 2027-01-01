@@ -2,6 +2,7 @@
 import { readFile, writeFile, mkdir, rm, cp } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { md, wd, hr, aliases, findIn, squash, iso, stale, shutThen, thick, GROW } from '../src/logic.js';
+import { plan, cta, pages, ICONS } from './touch.mjs';
 const at = (p) => new URL(`../${p}`, import.meta.url); const read = async (p) => JSON.parse(await readFile(at(p), 'utf8').catch(() => 'null'));
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`); const SITE = (process.env.SITE_URL || '').replace(/\/$/, '');
 let fest = await read('data/festivals.json'); let ans = await read('data/answers.json'); const sample = !ans; const hand = !fest; // sample: AI 답이 없는 시안, hand: 일정을 사람이 옮김
@@ -22,11 +23,12 @@ for (const x of await read('data/ice.json') || []) {
   const d0 = today > f.s ? today : f.s; const now = thick(x, T, today); const open = thick(x, T, d0); if (!now || !open) continue;
   iceAll.push({ ...x, f, now, open, d0 }); f.icy = { now: now[0], need: x.need };
 }
+const air = await read('data/air.json'); for (const f of F) f.touch = plan(f, air, today);
 const label = hand ? '사람이 옮긴 공식 일정' : '한국관광공사 행사 정보';
 await rm(at('dist'), { recursive: true, force: true }); await mkdir(at('dist'), { recursive: true }); await cp(at('public'), at('dist'), { recursive: true });
 const slim = F.map(({ mod, hsrc, seedAi, count, ...f }) => f);
 await writeFile(at('src/data.js'), `export const META=${JSON.stringify({ at: fest.at, label, week: ans.latest, ok: ans.complete !== false })};\nexport const F=${JSON.stringify(slim)};\n`);
-const files = ['app.js', 'art.js', 'logic.js', 'map.js', 'boot.js', 'ice.js', 'data.js', 'style.css', 'title.woff2', 'title-latin.woff2']; for (const f of files) await cp(at(`src/${f}`), at(`dist/${f}`));
+const files = ['app.js', 'art.js', 'logic.js', 'map.js', 'boot.js', 'ice.js', 'touch.js', 'feel.js', 'data.js', 'style.css', 'title.woff2', 'title-latin.woff2']; for (const f of files) await cp(at(`src/${f}`), at(`dist/${f}`));
 const h = createHash('sha1'); for (const f of files) h.update(await readFile(at(`src/${f}`))); const ver = h.digest('hex').slice(0, 10); await writeFile(at('dist/sw.js'), (await readFile(at('src/sw.js'), 'utf8')).replace('__VER__', ver));
 const tpl = await readFile(at('src/page.html'), 'utf8'); const urls = [];
 const when = (f) => `${md(f.s)} ~ ${md(f.e)}`; const time = (f) => (f.h ? `, ${hr(f.h[0])}부터 ${hr(f.h[1])}까지` : '');
@@ -44,15 +46,14 @@ async function put(path, { title, desc, body, f = '', ld, og = 'og.png', lost })
   const R = lost ? (SITE ? `${SITE}/` : './') : '../'.repeat(path.split('/').filter(Boolean).length) || './';
   const head = `<title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE || '.'}/${og}"><meta name="twitter:card" content="summary_large_image">${SITE ? `<link rel="canonical" href="${SITE}/${encodeURI(path)}">` : ''}${sample ? '<meta name="robots" content="noindex">' : ''}${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}`;
   const foot = `<footer>출처: <a href="https://www.genrank.com/ko-kr">GenRank.com</a>(AI 답, ${md(ans.latest)} 주). AI가 많이 추천했다고 더 좋은 축제라는 뜻은 아닙니다. 일정 출처 ${hand ? `<a href="https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp">문화체육관광부 축제 목록</a>과 각 축제 안내(사람이 ${md(fest.at.slice(0, 10))}에 옮김)` : '<a href="https://www.data.go.kr/data/15101578/openapi.do">한국관광공사 행사 정보</a>'}. 거리는 직선으로 잰 어림값입니다. 가기 전에 주최 측에 한 번 더 확인하세요. <a href="__R__how/">만든 방법</a></footer>`;
-  const html = tpl.replace('__HEAD__', () => head).replace('__BODY__', () => body + foot).replace('__F__', esc(f)).replace('__APP__', () => (body.includes('id="ice-data"') ? '<script type="module" src="__R__ice.js"></script>' : body.includes('class="reel"') ? `<script src="__R__boot.js"></script><script type="module" src="__R__app.js" onerror="broke()"></script>` : '')).replaceAll('__R__', R);
+  const html = tpl.replace('__HEAD__', () => head).replace('__BODY__', () => body + foot).replace('__F__', esc(f)).replace('__APP__', () => (body.includes('id="touch-data"') ? '<script type="module" src="__R__touch.js"></script>' : body.includes('id="ice-data"') ? '<script type="module" src="__R__ice.js"></script>' : body.includes('class="reel"') ? `<script src="__R__boot.js"></script><script type="module" src="__R__app.js" onerror="broke()"></script>` : '')).replaceAll('__R__', R);
   if (!lost) { await mkdir(at(`dist/${path}`), { recursive: true }); urls.push(path); }
   await writeFile(at(`dist/${lost ? '404.html' : `${path}index.html`}`), html);
 }
 const mslug = (m) => m.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const app = await readFile(at('src/app.html'), 'utf8');
 const list = (L) => `<ul class="list">${L.map((f) => `<li><a href="__R__f/${encodeURIComponent(f.slug)}/">${esc(f.n)}</a> ${esc(f.p)}, ${when(f)}${time(f)}${f.ai ? `. <a href="${q(f.ai[0].slug)}">추천한 AI 답 ${f.count}편, 출처 GenRank.com</a>` : ''}</li>`).join('')}</ul>`;
-const iceCta = (f) => (f.icy ? `<a class="icecta" href="__R__ice/${encodeURIComponent(f.slug)}/">${auger}<span><b>이 강, 정말 얼었을까요?</b><small>폰으로 얼음을 뚫어 보세요. 필요한 두께는 ${f.icy.need}cm</small></span></a>` : '');
-const fill = (f, first) => app.replace('__SAY__', () => `<h2>${esc(f.n)}</h2><p>${esc(f.p)}, ${when(f)}${time(f)}</p>${f.news?.why ? `<p class="wh">${esc(f.news.why)}</p>` : ''}`).replace('__ICE__', () => iceCta(f)).replace('__AI__', () => aiHtml(f)).replace('__CROWD__', () => crowdHtml).replace('__FACT__', () => factHtml).replace('__LIST__', () => (first ? `<section class="in cal"><h2>받아 둔 축제 모두</h2>${list(F)}</section><section class="in cal"><h2>질문마다, AI마다 보기</h2><ul class="list">${[...new Map(told.map((a) => [a.slug, a.q]))].map(([s, t]) => `<li><a href="__R__q/${s}/">${esc(t)}</a></li>`).join('')}${[...new Set(told.map((a) => a.model))].map((m) => `<li><a href="__R__ai/${mslug(m)}/">${esc(m)} 답이 권한 축제</a></li>`).join('')}</ul></section>` : ''));
+const fill = (f, first) => app.replace('__SAY__', () => `<h2>${esc(f.n)}</h2><p>${esc(f.p)}, ${when(f)}${time(f)}</p>${f.news?.why ? `<p class="wh">${esc(f.news.why)}</p>` : ''}`).replace('__ICE__', () => ICONS + cta(f)).replace('__AI__', () => aiHtml(f)).replace('__CROWD__', () => crowdHtml).replace('__FACT__', () => factHtml).replace('__LIST__', () => (first ? `<section class="in cal"><h2>받아 둔 축제 모두</h2>${list(F)}</section><section class="in cal"><h2>질문마다, AI마다 보기</h2><ul class="list">${[...new Map(told.map((a) => [a.slug, a.q]))].map(([s, t]) => `<li><a href="__R__q/${s}/">${esc(t)}</a></li>`).join('')}${[...new Set(told.map((a) => a.model))].map((m) => `<li><a href="__R__ai/${mslug(m)}/">${esc(m)} 답이 권한 축제</a></li>`).join('')}</ul></section>` : ''));
 const og = (f) => `og-${f.art}.png`;
 await put('', { title: '지금 가도 돼요? | AI가 추천한 축제, 그날 여는지', desc: `AI가 추천한 축제가 그날 정말 여는지 봅니다. 미뤄졌는지, 일부만 여는지, 언제 가면 되는지. 전국 축제 ${F.length}곳.`, body: fill(F[0], true) });
 for (const f of F) {
@@ -75,10 +76,11 @@ for (const x of iceAll) { // 얼음 뚫기 한 쪽
 <button type="button" class="drill">꾹 눌러 얼음 뚫기</button>
 <div class="after"><h2>${fresh ? `${md(x.seen)}에 잰 얼음은 ${x.cm[0]}~${x.cm[1]}cm` : `${md(x.seen)}에는 아직 얼지 않았어요`}</h2><p>필요한 두께는 ${x.need}cm예요. ${esc(x.needSrc)}예요.${fresh ? '' : ' 그 뒤로 잰 기록을 찾지 못해, 오늘 두께는 기온으로 어림했어요.'}</p>${x.d0 > today ? `<h2>예보대로 추우면 ${md(x.d0)}에는 ${span(x.open)}</h2><p>${x.open[0] >= x.need ? '적게 잡아도 기준을 넘어요.' : x.open[1] < x.need ? '많이 잡아도 기준에 모자라요. 여는 날이 바뀌는지 꼭 확인하세요.' : `기준 ${x.need}cm가 이 사이에 있어요. 예정대로 열 수도, 얼음낚시만 줄이거나 미룰 수도 있으니 가기 전날 확인하세요.`} 축제장은 물길을 막고 눈을 뿌려 얼음을 더 두껍게 만들기도 해요.</p>` : ''}
 <p class="caut"><b>얼음 위에 올라가도 된다는 뜻이 아니에요.</b> 기온으로 셈한 어림이라 실제와 다를 수 있어요. 올라가도 되는지는 축제장에서 직접 잰 사람만 정할 수 있어요.</p>
-${f.tel ? `<a class="go" href="tel:${f.tel}">${esc(f.sn || f.n)}에 전화로 확인, ${f.tel}</a>` : ''}<a class="go" href="__R__">얼음 없이 오늘 여는 축제 보기</a>
+${f.tel ? `<a class="go" href="tel:${f.tel}">${esc(f.sn || f.n)}에 전화로 확인, ${f.tel}</a>` : ''}<a class="go" href="__R__touch/">다른 축제도 만져 보기</a>
 ${n?.ice ? `<h2>AI는 얼음 얘기를 했을까요?</h2><p>화천이나 평창 얼음 축제를 권한 AI 답 ${n.ice}편 중 얼음이나 날씨 때문에 바뀔 수 있다고 말한 답은 ${n.icy}편이에요. ${md(ans.latest)} 주까지 4주 치예요. ${f.ai ? src(f.ai[0].slug) : ''}</p>` : ''}
 <h2>어떻게 셈했나요</h2><p>잰 날 두께에 그 뒤 추위를 더했어요. 하루 평균 영하 기온을 모두 더한 값의 제곱근에 ${GROW[0]}~${GROW[1]}을 곱하는 <a href="https://coldregionsresearch.tpub.com/TN04-3/TN04-30003.htm">강 얼음 식</a>이고, 곱하는 수는 화천군이 잰 두께 기사(<a href="https://www.kukinews.com/article/view/kuk202401040074">2024년</a>, <a href="https://www.kukinews.com/article/view/kuk202501060104">2025년</a>, <a href="https://www.twig24.com/news/2026/01/07/20260107500128">2026년 1월</a>, <a href="https://www.kukinews.com/article/view/kuk202612310099">12월</a>)와 그때 기온으로 거꾸로 얻었어요. 추위가 거의 쌓이기 전에 잰 2024년 12월 13일 기록은 뺐어요.</p><p>두께: <a href="${esc(x.src[1])}">${esc(x.src[0])}</a>${x.needLink ? `, <a href="${esc(x.needLink)}">필요한 두께</a>` : ''}. 기온: <a href="https://open-meteo.com/">Open-Meteo</a>(CC BY 4.0), ${md(iso(Date.parse(wx.at)))}에 받음.</p></div><script type="application/json" id="ice-data">${JSON.stringify({ now: x.now, open: x.open, need: x.need, m: fresh && x.now[0] === x.cm[0] ? 1 : 0 })}</script></div>` });
 }
+await pages({ F, air, today, put, esc, src, og });
 const Q = new Map(); for (const a of ans.all) { const x = Q.get(a.slug) || { q: a.q, slug: a.slug, rows: [] }; x.rows.push(a); Q.set(a.slug, x); }
 const byId = ids;
 for (const x of Q.values()) {

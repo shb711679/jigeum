@@ -25,3 +25,6 @@ test('담아 둔 축제가 바뀌면 알린다', () => { const k = { s: '2027-01
 import { thick, ICY } from '../src/logic.js';
 test('잰 두께에서 추위만큼 얼음이 자란다', () => { const x = { seen: '2026-12-31', cm: [9, 11] }; const T = { '2027-01-01': -12, '2027-01-02': -10, '2027-01-03': 30 }; assert.deepEqual(thick(x, T, '2027-01-01'), [9, 11]); const [a, b] = thick(x, T, '2027-01-03'); assert.ok(a > 9 && a < b && b < 20); assert.deepEqual(thick(x, T, '2027-01-04'), [9, 11]); assert.equal(thick(x, T, '2027-02-01'), null); });
 test('얼음을 걱정한 답을 알아본다', () => { assert.ok(ICY.test('결빙 상태에 따라 변동될 수 있어요')); assert.ok(ICY.test('날씨에 따라 일정이 바뀔 수 있습니다')); assert.ok(!ICY.test('얼음낚시와 송어 체험을 할 수 있는 축제')); });
+import { chill, lit, leg, deg } from '../src/feel.js';
+test('체감온도는 기상청 표와 같다', () => { assert.equal(Math.round(chill(-10, 20.16)), -18); assert.equal(Math.round(chill(-5, 20.16)), -12); assert.equal(Math.round(chill(0, 40)), -7); assert.equal(chill(12, 30), 12); assert.equal(deg(-0.2), '0도'); });
+test('불은 켜는 시각부터 끄는 시각까지만 켜진다', () => { assert.equal(lit(1079, [18, 23]).on, false); assert.match(lit(1079, [18, 23]).sub, /1분 뒤/); assert.equal(lit(1080, [18, 23]).on, true); assert.equal(lit(1380, [18, 23]).big, '꺼졌어요'); assert.equal(lit(1050, [17.5, 22.5]).on, true); assert.match(leg(38), /무릎 아래/); });

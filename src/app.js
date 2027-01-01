@@ -4,7 +4,7 @@ import { md, wd, iso, addDays, see as judge, squash, findIn, changed } from './l
 import { art, poster as draw } from './art.js';
 import { KR } from './map.js';
 const H = { 서울: [37.56, 126.98], 인천: [37.46, 126.7], 수원: [37.26, 127.03], 춘천: [37.88, 127.73], 강릉: [37.75, 128.88], 아산: [36.79, 127], 대전: [36.35, 127.38], 전주: [35.82, 127.15], 광주: [35.16, 126.85], 대구: [35.87, 128.6], 부산: [35.18, 129.08], 제주: [33.5, 126.53] };
-const AUGER=document.querySelector('.icecta svg')?.outerHTML||'';const ROOT = new URL('./', import.meta.url).href;
+const ROOT = new URL('./', import.meta.url).href;
 const $ = (s) => document.querySelector(s); const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`); const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const mem = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { /* 저장이 막힌 브라우저 */ } } };
 const clock = () => ({ today: iso(Date.now()), hour: +new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Seoul', hour: '2-digit' }).format(Date.now()) % 24 });
@@ -26,7 +26,7 @@ function info(){const f=F[cur],v=see(f,day),first=D.find(d=>d>day&&good(f,d));co
 $('.dots').innerHTML=`${pos()+1} <span>/ ${R.length}</span>`;
 $('.say').innerHTML=`<h2>${esc(f.n)}</h2><p>${esc(f.p)}, ${md(f.s)} ~ ${md(f.e)}</p>${w?`<p class="wh">${esc(w)}</p>`:''}${v.k==='part'?`<div class="two"><p><b>해요</b>${esc(f.news.ok)}</p><p><b>쉬어요</b>${esc(f.news.stop)}</p></div>`:''}${!good(f,day)&&first?`<button type="button" class="best" data-d="${first}">${md(first)} ${wd(first)}요일로 바꿔 보기<small>받아 둔 일정에서 가장 빨리 갈 수 있는 날</small></button>`:''}
 <div class="act">${f.tel?`<a href="tel:${f.tel}">전화로 확인<br>${f.tel}</a>`:''}<button type="button" data-send>가족에게 보내기</button></div><button type="button" class="more" data-keep aria-pressed="${!!keep[f.id]}">${keep[f.id]?'담아 뒀어요. 누르면 빼기':'담아 두기, 일정이 바뀌면 여기서 알려 드려요'}</button>${day>today&&good(f,day)?`<button type="button" class="more" data-cal>전날 저녁에 다시 확인 알림 받기</button>`:''}<p class="src" role="status">일정은 ${esc(META.label)}, ${esc(md(iso(Date.parse(META.at))))}에 받음.${f.news?.src?` 소식은 <a href="${esc(f.news.src[1])}">${esc(f.news.src[0])}</a>, ${esc(md(f.news.seen))} 확인.`:''}</p>`;
-$('.iceslot').innerHTML=f.icy?`<a class="icecta" href="${ROOT}ice/${encodeURIComponent(f.slug)}/">${AUGER}<span><b>이 강, 정말 얼었을까요?</b><small>폰으로 얼음을 뚫어 보세요. 필요한 두께는 ${f.icy.need}cm</small></span></a>`:'';
+{const t=$('.iceslot'),b=f.touch?.length?`<section class="in feelbox"><h2>폰으로 먼저 가 보기</h2>${f.touch.map(([k,n,x])=>`<a class="feelgo k-${k}" href="${ROOT}${k}/${encodeURIComponent(f.slug)}/"><svg aria-hidden="true"><use href="#t-${k}"/></svg><span><b>${esc(n)}</b><small>${esc(x)}</small></span></a>`).join('')}</section>`:'';t.querySelector('.feelbox')?.remove();t.insertAdjacentHTML('beforeend',b)}
 $('.ai ul').innerHTML=!f.ai?'<li>최근 4주 동안 이 축제를 권한 AI 답은 없었어요.</li>':f.ai.slice(0,3).map(x=>`<li>${x.old?'<b class="oldday">바뀌기 전 날짜</b> ':''}${esc(x.quote)}<small>${esc(x.model)}, ${esc(md(x.week))} 주 답. <a href="https://www.genrank.com/ko-kr/q/${encodeURIComponent(x.slug)}">출처 GenRank.com</a></small></li>`).join('');
 history.replaceState(null,'',`${ROOT}f/${encodeURIComponent(f.slug)}/${day===today?'':`?d=${day}`}`.replace(/^(.*)$/,(u)=>moved?u:location.href));
 const L=F.filter(x=>x!==f&&['open','part'].includes(see(x,day).k)).sort((a,b)=>km(a)-km(b)).slice(0,4);map();

@@ -8,6 +8,20 @@
 |---|---|---|---|
 | ![얼음 조각이 뜬 강과 ‘아직 안 열어요’ 현수막](docs/1.png) | ![얼어붙은 강에서 낚시하는 사람들과 ‘열 예정이에요’ 현수막](docs/2.png) | ![눈썰매는 타지만 얼음판은 막아 둔 그림과 ‘일부만 열어요’ 현수막](docs/3.png) | ![출발하는 도시에서 가까운 순서로 본 지도와 목록](docs/4.png) |
 
+## 폰으로 먼저 가 보기
+AI가 추천한 축제를 가기 전에 폰으로 만져 봅니다. 그림만 있는 놀이가 아니라, 모두 그곳의 오늘 자료대로 움직입니다. [모두 보기](https://shb711679.github.io/jigeum/touch/)
+
+| | 얼음 뚫어 보기 | 불 켜 보기 | 눈 밟아 보기 | 입김 불어 보기 |
+|---|---|---|---|---|
+| 하는 일 | 꾹 눌러 드릴로 뚫음 | 줄을 당김 | 한 걸음씩 걸음 | 마이크에 불거나 꾹 누름 |
+| 자료대로 되는 것 | 언 깊이에서 물이 터짐 | 불 켜는 시각 전에는 안 켜짐 | 쌓인 눈만큼 발이 빠짐 | 추울수록 입김이 짙고 오래 남음 |
+| 알게 되는 것 | 열 수 있는 두께까지 얼마나 남았는지 | 해 지고 몇 분 뒤에 켜지는지 | 어떤 신발을 신을지 | 체감온도와 입을 옷 |
+| 축제 | 화천, 평창 | 빛축제 | 눈축제 | 모든 축제 |
+
+<img src="docs/6.png" width="200" alt="오후 4시, 줄을 당겨도 켜지지 않는 청계천 등불"> <img src="docs/7.png" width="200" alt="저녁 6시가 지나 켜진 등불"> <img src="docs/8.png" width="200" alt="대관령에 쌓인 눈 38cm에 빠진 장화"> <img src="docs/9.png" width="200" alt="입김이 서린 화면을 손가락으로 닦아 본 평창송어축제">
+
+체감온도는 [기상청 겨울 체감온도 식](https://data.kma.go.kr/climate/windChill/selectWindChillChart.do)으로 셈합니다. 쌓인 눈은 날씨 모델이 셈한 값이라 축제장에서 잰 값과 다를 수 있다고 화면에 밝힙니다. 마이크 소리는 세기만 재고 저장하거나 보내지 않습니다.
+
 ## 폰으로 얼음 뚫기
 **AI가 알려 준 1월 9일에 축제가 열리려면, 그 전에 강이 25cm 얼어야 합니다.** 그래서 그 강의 얼음을 폰에서 진짜 두께에 가까운 크기로 그렸습니다. 꾹 누르면 드릴이 내려가며 소리와 진동이 나고, 지금 언 깊이에서 물이 터집니다. 축제를 열 수 있는 두께는 그보다 한참 아래에 줄로 그어 두었습니다. [화천천 얼음 뚫어 보기](https://shb711679.github.io/jigeum/ice/얼음나라화천-산천어축제/)
 
@@ -37,7 +51,7 @@ AI는 축제를 권하면서 언제 여는지 빠뜨리거나, 그 뒤에 바뀐
 | GenRank.com `GET /api/v2/questions/{slug}/results?week=` | `scripts/answers.mjs` | 답 원문에서 추천한 축제와 날짜를 읽음 |
 | GenRank.com `GET /api/v2/regions`, `/questions/results?slugs=` | `scripts/answers.mjs` | 지역 질문의 답 |
 | 한국관광공사 국문 관광정보 [15101578](https://www.data.go.kr/data/15101578/openapi.do) `searchFestival2`, `detailIntro2` | `scripts/festivals.mjs` | 축제 기간, 장소, 전화, 여는 시간 |
-| [Open-Meteo](https://open-meteo.com/) 하루 평균 기온(CC BY 4.0) | `scripts/weather.mjs` | 잰 날 뒤로 얼음이 얼마나 자랐는지 |
+| [Open-Meteo](https://open-meteo.com/) 기온, 바람, 쌓인 눈, 해 지는 시각(CC BY 4.0) | `scripts/weather.mjs` | 얼음, 불, 눈, 입김 |
 | `data/ice.json` | 사람 | 잰 얼음 두께와 필요한 두께, 기사 주소 |
 | `data/notices.json` | 사람 | 일부 프로그램이 멈춘 소식. 본 날짜와 주소를 적고 21일 뒤 내림 |
 
@@ -48,6 +62,7 @@ AI는 축제를 권하면서 언제 여는지 빠뜨리거나, 그 뒤에 바뀐
 |---|---|
 | [`/f/평창송어축제/`](https://shb711679.github.io/jigeum/f/평창송어축제/) | 축제마다 한 쪽 |
 | [`/ice/평창송어축제/`](https://shb711679.github.io/jigeum/ice/평창송어축제/) | 얼음 뚫기. 강마다 한 쪽 |
+| [`/light/서울빛초롱축제/`](https://shb711679.github.io/jigeum/light/서울빛초롱축제/), [`/snow/대관령눈꽃축제/`](https://shb711679.github.io/jigeum/snow/대관령눈꽃축제/), [`/breath/평창송어축제/`](https://shb711679.github.io/jigeum/breath/평창송어축제/) | 불 켜 보기, 눈 밟아 보기, 입김 불어 보기 |
 | [`/q/cultural-best-general-5/`](https://shb711679.github.io/jigeum/q/cultural-best-general-5/) | GenRank.com 질문마다 한 쪽 |
 | [`/ai/gpt-6-luna/`](https://shb711679.github.io/jigeum/ai/gpt-6-luna/) | AI마다 한 쪽 |
 
