@@ -91,6 +91,10 @@ export function daysNear(line, al) {
   for (const re of [/(\d{1,2})\s?월\s?(\d{1,2})(?=\s?(?:일|~|-|–|\())/g, /20\d\d\s?[.\-/년]\s?(\d{1,2})\s?[.\-/월]\s?(\d{1,2})/g, /(?<![\d.])(\d{1,2})[./](\d{1,2})(?!\d)/g]) for (const x of t.matchAll(re)) if (+x[1] >= 1 && +x[1] <= 12 && +x[2] >= 1 && +x[2] <= 31) out.push(`${+x[1]}-${+x[2]}`);
   return [...new Set(out)];
 }
+// AI 답 한 편이 나온 주(일요일부터 7일)에 열지 않는 축제들. 날짜가 바뀐 축제는 지금 일정으로 본다
+export const shutThen = (a, byId) => { const end = addDays(a.week, 6); return a.ids.map((i) => byId.get(i)).filter((f) => f && (f.s > end || f.e < a.week)); };
+// 담아 둔 축제가 지난번과 달라졌는지
+export const changed = (k, f) => (!f || f.gone ? '공식 목록에서 빠졌어요. 전화로 확인하세요.' : k.s !== f.s || k.e !== f.e ? `날짜가 바뀌었어요. ${md(k.s)} ~ ${md(k.e)}에서 ${md(f.s)} ~ ${md(f.e)}로요.` : !k.stop && f.news?.stop ? `쉬는 프로그램이 생겼어요. ${f.news.stop}` : '');
 // 바뀌기 전 여는 날을 적고 바뀐 날은 적지 않은 답
 export const stale = (said, f) => { const k = (d) => `${+d.slice(5, 7)}-${+d.slice(8)}`; return f.was && f.was.s !== f.s ? said.filter((x) => x.days?.includes(k(f.was.s)) && !x.days.includes(k(f.s))) : []; };
 export function readAnswers(results, list) {
