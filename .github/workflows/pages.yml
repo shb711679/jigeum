@@ -1,0 +1,32 @@
+name: 일정 받기와 배포
+on:
+  push: { branches: [main], paths-ignore: ["data/festivals.json", "data/answers.json"] }
+  schedule:
+    - cron: "20 20,0,4,9 * * *" # 한국 시간 05:20, 09:20, 13:20, 18:20
+  workflow_dispatch:
+permissions: { contents: write, pages: write, id-token: write }
+concurrency: { group: pages }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm test
+      - name: 축제 일정 (못 받으면 지난 일정을 쓰고, 화면에 받은 날짜가 남는다)
+        run: test -z "$DATA_GO_KR_KEY" || npm run festivals || test -f data/festivals.json
+        env: { DATA_GO_KR_KEY: "${{ secrets.DATA_GO_KR_KEY }}" }
+      - name: AI 답 (새 측정 주가 있을 때만)
+        run: test -z "$GENRANK_API_KEY" || test ! -f data/festivals.json || npm run answers || test -f data/answers.json
+        env: { GENRANK_API_KEY: "${{ secrets.GENRANK_API_KEY }}" }
+      - name: 지난 일정과 견주려고 저장
+        run: |
+          git config user.name github-actions && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          for f in data/festivals.json data/answers.json; do if [ -f $f ]; then git add $f; fi; done; (git diff --cached --quiet || (git commit -m "자료 갱신" && git pull --rebase && git push))
+      - run: npm run build
+        env: { REQUIRE_REAL: "${{ secrets.GENRANK_API_KEY != '' && secrets.DATA_GO_KR_KEY != '' && '1' || '' }}", SITE_URL: "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" }
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+      - uses: actions/deploy-pages@v4
