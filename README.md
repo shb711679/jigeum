@@ -49,4 +49,4 @@ Node 22 이상. 설치할 패키지는 없습니다.
 | 인터넷이 끊김 | 마지막에 본 화면을 보여 줌 |
 
 ## 만든 도구와 출처
-글꼴 Black Han Sans(SIL OFL 1.1, `docs/BlackHanSans-OFL.txt`). 지도 윤곽은 Natural Earth(공개 도메인). 축제 그림은 이 저장소에서 코드로 직접 그렸습니다. 기획 검토, 코드, 그림, 문구는 Claude(Anthropic)와 함께 만들었습니다.
+글꼴 Black Han Sans(SIL OFL 1.1, `docs/BlackHanSans-OFL.txt`). 지도 윤곽은 Natural Earth(공개 도메인). 축제 그림은 이 저장소에서 코드로 직접 그렸습니다. 기획 검토, 코드, 그림, 문구는 Claude(Anthropic)와 함께 만들었습니다. 시연 영상의 목소리는 Cartesia(Speko) 음성 합성입니다.
