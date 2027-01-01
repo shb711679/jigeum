@@ -37,7 +37,7 @@ Node 22 이상. 설치할 패키지는 없습니다.
     GENRANK_API_KEY=... npm run answers
     SITE_URL=https://아이디.github.io/저장소 npm run build
 
-키가 없으면 2027년 1월 1일에 사람이 옮긴 21곳으로 시안을 만들고 아래에 그렇게 적습니다. 두 키를 넣은 뒤의 배포는 `REQUIRE_REAL=1`이라 실제 자료가 없으면 멈추고 지난 화면이 남습니다. 키는 저장소 Secrets(`GENRANK_API_KEY`, `DATA_GO_KR_KEY`)에서만 읽습니다.
+관광공사 키가 없으면 2027년 1월 1일에 사람이 공식 목록에서 옮긴 21곳의 일정을 쓰고 화면 아래에 그렇게 적습니다. GenRank 키를 넣은 뒤의 배포는 `REQUIRE_REAL=1`이라 AI 답을 못 받으면 멈추고 지난 화면이 남습니다. 키는 저장소 Secrets(`GENRANK_API_KEY`, `DATA_GO_KR_KEY`)에서만 읽습니다.
 
 ## 안 될 때
 | 경우 | 화면 |

@@ -1,7 +1,7 @@
 // GenRank.com API v2 → data/answers.json. 새로 끝난 측정 주가 있을 때만 받는다.
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { readAnswers } from '../src/logic.js';
+import { readAnswers, aliases } from '../src/logic.js';
 const BASE = process.env.GENRANK_BASE || 'https://www.genrank.com/api/v2';
 const KEY = process.env.GENRANK_API_KEY;
 const at = (p) => new URL(`../${p}`, import.meta.url);
@@ -25,7 +25,8 @@ async function get(path, params = {}) {
   }
   throw new Error(`${path} 응답이 없습니다.`);
 }
-const { list } = JSON.parse(await readFile(at('data/festivals.json'), 'utf8').catch(() => { throw new Error('축제 일정을 먼저 받으세요: npm run festivals'); }));
+// 공식 일정을 아직 못 받았으면 사람이 옮긴 축제 목록에서 이름을 찾는다
+const list = JSON.parse(await readFile(at('data/festivals.json'), 'utf8').catch(() => 'null'))?.list || JSON.parse(await readFile(at('data/seed.json'), 'utf8')).map((f) => ({ ...f, al: aliases(f.n, f.al) }));
 const { runs } = await get('/runs', { weeks: WEEKS + 1 });
 const weeks = [...new Set(runs.filter((r) => r.status === 'completed' && r.scope === 'national' && (!r.language || r.language === 'ko')).map((r) => r.week_start))].sort().reverse().slice(0, WEEKS);
 if (!weeks.length) throw new Error('끝난 측정 주를 찾지 못했습니다.');

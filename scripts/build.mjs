@@ -4,19 +4,19 @@ import { createHash } from 'node:crypto';
 import { md, wd, hr, aliases, findIn, squash, iso } from '../src/logic.js';
 const at = (p) => new URL(`../${p}`, import.meta.url); const read = async (p) => JSON.parse(await readFile(at(p), 'utf8').catch(() => 'null'));
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`); const SITE = (process.env.SITE_URL || '').replace(/\/$/, '');
-let fest = await read('data/festivals.json'); let ans = await read('data/answers.json'); const sample = !(fest && ans);
+let fest = await read('data/festivals.json'); let ans = await read('data/answers.json'); const sample = !ans; const hand = !fest; // sample: AI 답이 없는 시안, hand: 일정을 사람이 옮김
 if (sample && process.env.REQUIRE_REAL) { console.error('실제 자료가 없어 배포를 멈춥니다. 지난 화면이 그대로 남습니다.'); process.exit(1); }
-if (sample) { // 키가 없을 때의 시안: 2027-01-01에 사람이 옮긴 일정
+if (hand) { // 관광공사 키가 없을 때: 2027-01-01에 사람이 옮긴 일정
   const list = (await read('data/seed.json')).map((f) => ({ ...f, al: aliases(f.n, f.al) })); fest = { at: '2027-01-01T05:00:00Z', list };
-  ans = { latest: '2026-12-27', stat: null, all: [], said: {} };
 }
+if (sample) ans = { latest: '2026-12-27', stat: null, all: [], said: {} };
 const today = iso(Date.now()); const F = fest.list; const notices = await read('data/notices.json') || [];
 // 확인한 소식을 이름으로 잇는다. 기한이 지났거나 확인한 지 21일 넘은 소식은 쓰지 않는다
 for (const n of notices) { if (!n.seen || n.until < today || (Date.parse(today) - Date.parse(n.seen)) / 864e5 > 21) continue; const al = n.match.map(squash); const f = F.find((x) => x.al.some((a) => al.includes(a))); if (f) { const { match, until, ...rest } = n; f.news = rest; } }
 for (const f of F) { const s = ans.said[f.id] || []; f.count = s.length; if (s.length) f.ai = [...new Map([...s].sort((a, b) => b.week.localeCompare(a.week)).map((x) => [x.model + x.slug, x])).values()].slice(0, 3); else if (sample && f.seedAi) f.ai = [{ quote: '이때 AI 답에 나온 축제예요. 실제 답 문장은 출품용 화면에 보여요.', model: 'AI', week: `2026-${f.seedAi.match(/\d+/g)[0].padStart(2, '0')}-${f.seedAi.match(/\d+/g)[1].padStart(2, '0')}`, slug: 'places-best-general' }]; }
 F.sort((a, b) => b.count - a.count || !!b.news - !!a.news || !!b.ai - !!a.ai || a.s.localeCompare(b.s));
 if (!sample) { const i = F.findIndex((f) => f.ai && (f.was || f.news?.stop)); if (i > 0) F.unshift(...F.splice(i, 1)); } else { const i = F.findIndex((f) => f.id === 'pc'); F.unshift(...F.splice(i, 1)); }
-const label = sample ? '손으로 옮긴 시안 일정' : '한국관광공사 행사 정보';
+const label = hand ? '사람이 옮긴 공식 일정' : '한국관광공사 행사 정보';
 await rm(at('dist'), { recursive: true, force: true }); await mkdir(at('dist'), { recursive: true }); await cp(at('public'), at('dist'), { recursive: true });
 const slim = F.map(({ mod, hsrc, seedAi, count, ...f }) => f);
 await writeFile(at('src/data.js'), `export const META=${JSON.stringify({ at: fest.at, label, week: ans.latest })};\nexport const F=${JSON.stringify(slim)};\n`);
@@ -29,7 +29,7 @@ const factHtml = ans.stat ? `<p class="fact">AI 답 ${ans.stat.festival}편이 �
 async function put(path, { title, desc, body, f = '', ld, og = 'og.png', lost }) {
   const R = lost ? (SITE ? `${SITE}/` : './') : '../'.repeat(path.split('/').filter(Boolean).length) || './';
   const head = `<title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE || '.'}/${og}"><meta name="twitter:card" content="summary_large_image">${SITE ? `<link rel="canonical" href="${SITE}/${encodeURI(path)}">` : ''}${sample ? '<meta name="robots" content="noindex">' : ''}${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}`;
-  const foot = `<footer>추천 출처 <a href="https://www.genrank.com/ko-kr">GenRank.com</a>(AI 답, ${md(ans.latest)} 주). AI가 많이 추천했다고 더 좋은 축제라는 뜻은 아닙니다. 일정 출처 ${sample ? '문화체육관광부 축제 목록과 각 축제 안내(손으로 옮긴 시안)' : '<a href="https://www.data.go.kr/data/15101578/openapi.do">한국관광공사 행사 정보</a>'}. 거리는 직선으로 잰 어림값입니다. 가기 전에 주최 측에 한 번 더 확인하세요. <a href="__R__how/">만든 방법</a></footer>`;
+  const foot = `<footer>추천 출처 <a href="https://www.genrank.com/ko-kr">GenRank.com</a>(AI 답, ${md(ans.latest)} 주). AI가 많이 추천했다고 더 좋은 축제라는 뜻은 아닙니다. 일정 출처 ${hand ? `<a href="https://www.mcst.go.kr/site/s_culture/festival/festivalList.jsp">문화체육관광부 축제 목록</a>과 각 축제 안내(사람이 ${md(fest.at.slice(0, 10))}에 옮김)` : '<a href="https://www.data.go.kr/data/15101578/openapi.do">한국관광공사 행사 정보</a>'}. 거리는 직선으로 잰 어림값입니다. 가기 전에 주최 측에 한 번 더 확인하세요. <a href="__R__how/">만든 방법</a></footer>`;
   const html = tpl.replace('__HEAD__', () => head).replace('__BODY__', () => body + foot).replace('__F__', esc(f)).replace('__APP__', () => (body.includes('class="reel"') ? '<script type="module" src="__R__app.js"></script>' : '')).replaceAll('__R__', R);
   if (!lost) { await mkdir(at(`dist/${path}`), { recursive: true }); urls.push(path); }
   await writeFile(at(`dist/${lost ? '404.html' : `${path}index.html`}`), html);

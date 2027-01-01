@@ -18,14 +18,14 @@ jobs:
         run: test -z "$DATA_GO_KR_KEY" || npm run festivals || test -f data/festivals.json
         env: { DATA_GO_KR_KEY: "${{ secrets.DATA_GO_KR_KEY }}" }
       - name: AI 답 (새 측정 주가 있을 때만)
-        run: test -z "$GENRANK_API_KEY" || test ! -f data/festivals.json || npm run answers || test -f data/answers.json
+        run: test -z "$GENRANK_API_KEY" || npm run answers || test -f data/answers.json
         env: { GENRANK_API_KEY: "${{ secrets.GENRANK_API_KEY }}" }
       - name: 지난 일정과 견주려고 저장
         run: |
           git config user.name github-actions && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           for f in data/festivals.json data/answers.json; do if [ -f $f ]; then git add $f; fi; done; (git diff --cached --quiet || (git commit -m "자료 갱신" && git pull --rebase && git push))
       - run: npm run build
-        env: { REQUIRE_REAL: "${{ secrets.GENRANK_API_KEY != '' && secrets.DATA_GO_KR_KEY != '' && '1' || '' }}", SITE_URL: "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" }
+        env: { REQUIRE_REAL: "${{ secrets.GENRANK_API_KEY != '' && '1' || '' }}", SITE_URL: "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" }
       - name: gh-pages 가지에 배포
         run: |
           cd dist && git init -qb gh-pages && git config user.name github-actions && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
