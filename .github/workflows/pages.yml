@@ -4,12 +4,11 @@ on:
   schedule:
     - cron: "20 20,0,4,9 * * *" # 한국 시간 05:20, 09:20, 13:20, 18:20
   workflow_dispatch:
-permissions: { contents: write, pages: write, id-token: write }
+permissions: { contents: write }
 concurrency: { group: pages }
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment: github-pages
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -27,6 +26,8 @@ jobs:
           for f in data/festivals.json data/answers.json; do if [ -f $f ]; then git add $f; fi; done; (git diff --cached --quiet || (git commit -m "자료 갱신" && git pull --rebase && git push))
       - run: npm run build
         env: { REQUIRE_REAL: "${{ secrets.GENRANK_API_KEY != '' && secrets.DATA_GO_KR_KEY != '' && '1' || '' }}", SITE_URL: "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" }
-      - uses: actions/upload-pages-artifact@v3
-        with: { path: dist }
-      - uses: actions/deploy-pages@v4
+      - name: gh-pages 가지에 배포
+        run: |
+          cd dist && git init -qb gh-pages && git config user.name github-actions && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -A && git commit -qm "배포"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages
