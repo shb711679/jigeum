@@ -84,6 +84,15 @@ export function diff(old, list, today) {
 // GenRank 답 → 축제마다 추천한 답
 const plain = (l) => l.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/\[\d+\]/g, '').replace(/[*_#`|>]+/g, ' ').replace(/^\s*[-•\d.)]+\s*/, '').replace(/\(\s*\)/g, '').replace(/\s+/g, ' ').trim();
 const DATE = /\d{1,2}\s?월\s?\d{1,2}\s?일|\d{1,2}[./]\d{1,2}\s?(?:\(|~|–|-)|20\d\d[.-]\s?\d{1,2}[.-]/;
+// 축제 이름 바로 뒤 70자 안에 적힌 날짜들(월-일)
+export function daysNear(line, al) {
+  const names = al.map((a) => [...a].map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[\\s·]*')); const m = line.match(new RegExp(names.join('|'), 'i'));
+  const t = m ? line.slice(m.index + m[0].length, m.index + m[0].length + 70) : ''; const out = [];
+  for (const re of [/(\d{1,2})\s?월\s?(\d{1,2})(?=\s?(?:일|~|-|–|\())/g, /20\d\d\s?[.\-/년]\s?(\d{1,2})\s?[.\-/월]\s?(\d{1,2})/g, /(?<![\d.])(\d{1,2})[./](\d{1,2})(?!\d)/g]) for (const x of t.matchAll(re)) if (+x[1] >= 1 && +x[1] <= 12 && +x[2] >= 1 && +x[2] <= 31) out.push(`${+x[1]}-${+x[2]}`);
+  return [...new Set(out)];
+}
+// 바뀌기 전 여는 날을 적고 바뀐 날은 적지 않은 답
+export const stale = (said, f) => { const k = (d) => `${+d.slice(5, 7)}-${+d.slice(8)}`; return f.was && f.was.s !== f.s ? said.filter((x) => x.days?.includes(k(f.was.s)) && !x.days.includes(k(f.s))) : []; };
 export function readAnswers(results, list) {
   const said = {}; const all = []; const stat = { answers: 0, festival: 0, dated: 0 };
   for (const r of results) for (const a of r.responses || []) {
@@ -93,7 +102,7 @@ export function readAnswers(results, list) {
     let dated = false;
     for (const f of hit) {
       const line = lines.find((l) => f.al.some((x) => squash(l).includes(x))) || ''; const has = DATE.test(line); dated ||= has; const q = plain(line);
-      (said[f.id] ||= []).push({ week: r.week_start, slug: r.question.slug, q: r.question.text, model, dated: has, quote: q.length > 90 ? `${q.slice(0, 88)}…` : q });
+      (said[f.id] ||= []).push({ week: r.week_start, slug: r.question.slug, q: r.question.text, model, dated: has, days: daysNear(line, f.al), quote: q.length > 90 ? `${q.slice(0, 88)}…` : q });
     }
     stat.festival += 1; if (dated) stat.dated += 1;
     all.push({ week: r.week_start, slug: r.question.slug, q: r.question.text, model, dated, ids: hit.map((f) => f.id) });

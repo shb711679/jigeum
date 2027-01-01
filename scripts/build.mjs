@@ -1,7 +1,7 @@
 // 축제 일정 + AI 답 + 확인한 소식 → dist/ (정적 HTML)
 import { readFile, writeFile, mkdir, rm, cp } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { md, wd, hr, aliases, findIn, squash, iso } from '../src/logic.js';
+import { md, wd, hr, aliases, findIn, squash, iso, stale } from '../src/logic.js';
 const at = (p) => new URL(`../${p}`, import.meta.url); const read = async (p) => JSON.parse(await readFile(at(p), 'utf8').catch(() => 'null'));
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`); const SITE = (process.env.SITE_URL || '').replace(/\/$/, '');
 let fest = await read('data/festivals.json'); let ans = await read('data/answers.json'); const sample = !ans; const hand = !fest; // sample: AI 답이 없는 시안, hand: 일정을 사람이 옮김
@@ -12,10 +12,10 @@ if (hand) { // 관광공사 키가 없을 때: 2027-01-01에 사람이 옮긴 �
 if (sample) ans = { latest: '2026-12-27', stat: null, all: [], said: {} };
 const today = iso(Date.now()); const F = fest.list; const notices = await read('data/notices.json') || [];
 // 확인한 소식을 이름으로 잇는다. 기한이 지났거나 확인한 지 21일 넘은 소식은 쓰지 않는다
-for (const n of notices) { if (!n.seen || n.until < today || (Date.parse(today) - Date.parse(n.seen)) / 864e5 > 21) continue; const al = n.match.map(squash); const f = F.find((x) => x.al.some((a) => al.includes(a))); if (f) { const { match, until, ...rest } = n; f.news = rest; } }
-for (const f of F) { const s = ans.said[f.id] || []; f.count = s.length; if (s.length) f.ai = [...new Map([...s].sort((a, b) => b.week.localeCompare(a.week)).map((x) => [x.model + x.slug, x])).values()].slice(0, 3); else if (sample && f.seedAi) f.ai = [{ quote: '이때 AI 답에 나온 축제예요. 실제 답 문장은 출품용 화면에 보여요.', model: 'AI', week: `2026-${f.seedAi.match(/\d+/g)[0].padStart(2, '0')}-${f.seedAi.match(/\d+/g)[1].padStart(2, '0')}`, slug: 'places-best-general' }]; }
+for (const n of notices) { if (!n.seen || n.until < today || (Date.parse(today) - Date.parse(n.seen)) / 864e5 > 21) continue; const al = n.match.map(squash); const f = F.find((x) => x.al.some((a) => al.includes(a))); if (f) { const { match, until, was, ...rest } = n; f.news = rest; if (was && !f.was) f.was = was; } }
+for (const f of F) { const s = ans.said[f.id] || []; f.count = s.length; const old = stale(s, f); if (old.length) { f.old = { n: old.length, of: s.length, late: old.filter((x) => x.week === ans.latest).length, week: ans.latest }; s.sort((a, b) => old.includes(a) - old.includes(b)); } if (s.length) f.ai = [...new Map([...s].sort((a, b) => b.week.localeCompare(a.week)).map((x) => [x.model + x.slug, x])).values()].sort((a, b) => old.includes(b) - old.includes(a)).slice(0, 3).map(({ days, ...x }) => (old.some((o) => o.quote === x.quote && o.model === x.model) ? { ...x, old: 1 } : x)); else if (sample && f.seedAi) f.ai = [{ quote: '이때 AI 답에 나온 축제예요. 실제 답 문장은 출품용 화면에 보여요.', model: 'AI', week: `2026-${f.seedAi.match(/\d+/g)[0].padStart(2, '0')}-${f.seedAi.match(/\d+/g)[1].padStart(2, '0')}`, slug: 'places-best-general' }]; }
 F.sort((a, b) => b.count - a.count || !!b.news - !!a.news || !!b.ai - !!a.ai || a.s.localeCompare(b.s));
-if (!sample) { const i = F.findIndex((f) => f.ai && (f.was || f.news?.stop)); if (i > 0) F.unshift(...F.splice(i, 1)); } else { const i = F.findIndex((f) => f.id === 'pc'); F.unshift(...F.splice(i, 1)); }
+if (!sample) { const i = F.findIndex((f) => f.old); const j = i >= 0 ? i : F.findIndex((f) => f.ai && (f.was || f.news?.stop)); if (j > 0) F.unshift(...F.splice(j, 1)); } else { const i = F.findIndex((f) => f.id === 'pc'); F.unshift(...F.splice(i, 1)); }
 const label = hand ? '사람이 옮긴 공식 일정' : '한국관광공사 행사 정보';
 await rm(at('dist'), { recursive: true, force: true }); await mkdir(at('dist'), { recursive: true }); await cp(at('public'), at('dist'), { recursive: true });
 const slim = F.map(({ mod, hsrc, seedAi, count, ...f }) => f);
@@ -25,7 +25,8 @@ const h = createHash('sha1'); for (const f of files) h.update(await readFile(at(
 const tpl = await readFile(at('src/page.html'), 'utf8'); const urls = [];
 const when = (f) => `${md(f.s)} ~ ${md(f.e)}`; const time = (f) => (f.h ? `, ${hr(f.h[0])}부터 ${hr(f.h[1])}까지` : '');
 const q = (s) => `https://www.genrank.com/ko-kr/q/${encodeURIComponent(s)}`;
-const factHtml = ans.stat ? `<p class="fact">AI 답 ${ans.stat.festival}편이 축제를 권했고, 그중 ${ans.stat.festival - ans.stat.dated}편은 언제 여는지 적지 않았어요.<small>GenRank.com이 모은 AI 답 ${ans.stat.answers}편을 직접 읽고 셌습니다. ${md(ans.latest)} 주까지. <a href="__R__how/">센 방법</a></small></p>` : '';
+const wrong = F.filter((f) => f.old);
+const factHtml = ans.stat ? `${wrong.map((f) => `<p class="fact">${esc(f.n)}를 권한 AI 답 ${f.old.of}편 중 ${f.old.n}편이 바뀌기 전 개막일(${md(f.was.s)})을 적었어요.<small>지금 일정은 ${md(f.s)}부터입니다.${f.old.late ? ` 그중 ${f.old.late}편은 개막이 미뤄진 뒤인 ${md(f.old.week)} 주에 나온 답입니다.` : ' 모두 개막이 미뤄졌다는 소식이 나오기 전후의 답입니다.'}</small></p>`).join('')}<p class="fact">AI 답 ${ans.stat.festival}편이 축제를 권했고, 그중 ${ans.stat.festival - ans.stat.dated}편은 언제 여는지 적지 않았어요.<small>GenRank.com이 모은 AI 답 ${ans.stat.answers}편을 직접 읽고 셌습니다. ${md(ans.latest)} 주까지. <a href="__R__how/">센 방법</a></small></p>` : '';
 async function put(path, { title, desc, body, f = '', ld, og = 'og.png', lost }) {
   const R = lost ? (SITE ? `${SITE}/` : './') : '../'.repeat(path.split('/').filter(Boolean).length) || './';
   const head = `<title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE || '.'}/${og}"><meta name="twitter:card" content="summary_large_image">${SITE ? `<link rel="canonical" href="${SITE}/${encodeURI(path)}">` : ''}${sample ? '<meta name="robots" content="noindex">' : ''}${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}`;

@@ -1,5 +1,5 @@
 import { test } from 'node:test'; import assert from 'node:assert/strict'; import { readFile } from 'node:fs/promises';
-import { see, clean, aliases, findIn, hours, toFestival, diff, readAnswers, look, place, hr, addDays } from '../src/logic.js';
+import { see, clean, aliases, findIn, hours, toFestival, diff, readAnswers, look, place, hr, addDays, daysNear, stale } from '../src/logic.js';
 const now = { today: '2027-01-01', hour: 13 }; const J = async (p) => JSON.parse(await readFile(new URL(`../${p}`, import.meta.url), 'utf8'));
 const f = (x) => ({ s: '2026-12-20', e: '2027-01-10', ...x }); const A = (n, id = n) => ({ id, al: aliases(n) });
 test('기간 앞, 안, 뒤', () => { assert.equal(see(f(), '2026-12-19', now).k, 'wait'); assert.equal(see(f(), '2026-12-20', now).k, 'open'); assert.equal(see(f(), '2027-01-10', now).k, 'open'); assert.equal(see(f(), '2027-01-11', now).k, 'over'); });
@@ -17,3 +17,5 @@ test('AI 답에서 추천과 날짜를 센다', () => { const R = [{ week_start:
 test('이름으로 그림을 고른다', () => { assert.equal(look('진해군항제 벚꽃축제').kind, '꽃'); assert.equal(look('상주곶감축제').art, 'gm'); assert.equal(look('아산 성웅 이순신축제').art, 'fs'); });
 test('소식마다 본 날짜와 주소가 있고 축제와 이어진다', async () => { const S = await J('data/seed.json'); for (const n of await J('data/notices.json')) { assert.match(n.seen, /^\d{4}-\d\d-\d\d$/); assert.match(n.src[1], /^https:/); assert.ok(S.some((x) => findIn(n.match[0], [{ al: aliases(x.n, x.al) }]).length), n.match[0]); } });
 test('날짜 더하기', () => assert.equal(addDays('2027-01-31', 1), '2027-02-01'));
+test('축제 이름 뒤의 날짜를 읽는다', () => { const al = ['평창송어축제']; assert.deepEqual(daysNear('평창송어축제 (강원 평창): 2027.1.1~1.31로 확정', al), ['1-1', '1-31']); assert.ok(daysNear('평창 송어축제는 2027년 1월 1일부터 31일까지', al).includes('1-1')); assert.ok(daysNear('평창송어축제 1월 8일(금)~2월 9일', al).includes('1-8')); assert.deepEqual(daysNear('화천 1월 9일, 평창송어축제도 좋아요', al), []); });
+test('바뀌기 전 날짜를 적은 답만 고른다', () => { const x = { s: '2027-01-08', was: { s: '2027-01-01' } }; assert.equal(stale([{ days: ['1-1', '1-31'] }, { days: ['1-8', '2-9'] }, { days: ['1-1', '1-8'] }, { days: [] }], x).length, 1); assert.equal(stale([{ days: ['1-1'] }], { s: '2027-01-08' }).length, 0); });
