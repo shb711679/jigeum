@@ -1,7 +1,7 @@
 {
  "latest": "2026-12-27",
  "complete": true,
- "rule": "065ed15f",
+ "rule": "83a1df54",
  "said": {
   "gh": [
    {
@@ -2282,6 +2282,273 @@
     "quote": "포천 백운계곡 동장군축제는 눈썰매, 얼음썰매, 얼음낚시 등 다양한 체험 프로그램이 준비되어 있어 가족 나들이로 적합합니다."
    }
   ],
+  "jh": [
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "days": [],
+    "quote": "진해 군항제 (경남 창원 진해)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "창원 진해군항제 (경상남도)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "days": [],
+    "quote": "처음 가는 거면 진해 군항제 추천해요. 벚꽃 터널이랑 축제 분위기를 제대로 즐길 수 있는 대표 코스예요. (jgfestival.or.kr)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "days": [],
+    "quote": "여행 스타일과 방문 시기에 따라 최고의 벚꽃 축제가 달라지지만, 압도적인 규모와 축제 분위기를 원한다면 창원 진해 군항제 를 가장 추천합니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Naver AI Tab",
+    "dated": true,
+    "days": [
+     "3-27",
+     "4-5",
+     "4-1"
+    ],
+    "quote": "년 진해군항제 는 3월 27일 ~ 4월 5일에 열렸고, 안동벚꽃축제 는 4월 1일 ~ 5일에 열렸습니다. 두 행사 모두 현재는 종료됐어요."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "days": [],
+    "quote": "진해 군항제 (경남 창원)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "창원 진해 군항제 (경남 창원)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "days": [],
+    "quote": "축제 분위기 제대로 느끼고 싶으면 진해군항제 , 벚꽃도 보고 여행도 즐기고 싶으면 경주 추천해요. 🌸"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "days": [],
+    "quote": "대한민국에서 벚꽃 축제를 고른다면 규모와 축제 분위기 면에서 '진해 군항제'가 가장 압도적 입니다. 다만 방문 시기와 여행 스타일(당일치기, 야경, 드라이브 …"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "days": [],
+    "quote": "전남/경남: 진해 군항제는 국내 최대 규모의 축제로 여좌천 벚꽃 터널 등이 대표적이며, 하동의 십리벚꽃길도 유명합니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "days": [],
+    "quote": "진해 군항제 (경남 창원)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "창원 진해 군항제"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "days": [],
+    "quote": "축제 분위기 제대로 느끼고 싶으면: 진해 군항제 — 여좌천·경화역 벚꽃이 유명하고, 군악 공연도 즐길 수 있어요. 사람 많은 건 감안해야 해요. (jgfest…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "days": [],
+    "quote": "분위기와 동선에 따라 진해 군항제 , 여의도 봄꽃축제 ·석촌호수, 경주 대릉원 일대 같은 대표 벚꽃 축제가 인기가 많아요. 보통 3월 말~4월 중순 사이에 지…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "days": [],
+    "quote": "벚꽃 축제는 진해군항제 , 송파구 호수벚꽃축제 , 안동벚꽃축제 를 추천해요. 진해는 벚꽃 터널과 철길 풍경을, 송파는 호수 주변 산책을, 안동은 탈춤공원에서의…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "days": [],
+    "quote": "진해 군항제는 36만 그루의 벚나무가 있는 국내 최대 규모의 축제로, '벚꽃 축제의 분위기'를 제대로 느끼고 싶을 때 추천됩니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "창원 진해 군항제 (경남 창원)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "days": [],
+    "quote": "축제 분위기 제대로 느끼고 싶으면 진해 군항제 추천해요. 여좌천이랑 경화역 벚꽃길이 대표 코스예요. 다만 사람은 정말 많아요. (korean.visitkore…"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "days": [],
+    "quote": "국내에서 대표적인 벚꽃 축제로는 진해 군항제, 여의도 봄꽃축제, 석촌호수 벚꽃축제 가 꼽히며, 호수나 바다, 도심 등 원하는 분위기에 따라 선택하면 좋아요."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "days": [],
+    "quote": "제63회 진해군항제"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-3",
+    "q": "벚꽃 축제 어디가 좋아?",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "days": [],
+    "quote": "전국 축제: 2026년에는 진해군항제(경남 창원)가 국내 최대 규모로 3월 말부터 4월 초까지 진행되었으며, 하동 화개장터 벚꽃축제도 3월 말에 열렸습니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "창원 진해군항제 (3월 말 ~ 4월 초)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "진해 군항제 (경남 창원)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "진해군항제 (경남 창원)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "days": [],
+    "quote": "진해 군항제(벚꽃), 구례 산수유축제 등이 대표적입니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "진해군항제 (경남 창원)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "진해군항제 (경남 창원)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "진해군항제 (경남 창원)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "진해군항제 (경남 창원)"
+   }
+  ],
   "hc": [
    {
     "week": "2026-12-27",
@@ -3079,6 +3346,145 @@
     "quote": "영동곶감축제 : 2027.01.22~2027.01.24, 충청북도 영동군에서 열리며, 1월 말 나들이로 좋아요."
    }
   ],
+  "ad": [
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "안동 국제탈춤페스티벌 (9월 말 ~ 10월 초)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "안동 국제탈춤페스티벌 (경북 안동)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "days": [],
+    "quote": "안동 국제탈춤페스티벌 등 전통 문화 축제가 많이 열립니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "안동국제탈춤페스티벌 (경북 안동)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "days": [
+     "9-24",
+     "10-4"
+    ],
+    "quote": "가을 : 진주남강유등축제(10월 3일~18일), 안동국제탈춤페스티벌(9월 24일~10월 4일), 수원화성문화제(10월 4일~11일) 등이 있었습니다. 진주남강…"
+   }
+  ],
+  "jj": [
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "진주 남강유등축제 (10월)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "진주남강유등축제 (경남 진주)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "진주남강유등축제 (경남 진주)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "진주남강유등축제 (경남 진주)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "days": [
+     "10-3"
+    ],
+    "quote": "가을 밤 축제 : 진주남강유등축제는 10월 3일부터 18일까지 진주성과 남강 일원에서 열렸어요. 내년에도 가을 야간 나들이로 고려해 볼 만합니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "진주남강유등축제 (경남 진주)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "진주남강유등축제 (경남 진주)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "days": [
+     "10-3",
+     "9-24",
+     "10-4"
+    ],
+    "quote": "가을 : 진주남강유등축제(10월 3일~18일), 안동국제탈춤페스티벌(9월 24일~10월 4일), 수원화성문화제(10월 4일~11일) 등이 있었습니다. 진주남강…"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "진주남강유등축제 (경남 진주)"
+   }
+  ],
   "dg": [
    {
     "week": "2026-12-27",
@@ -3183,6 +3589,119 @@
     "dated": false,
     "days": [],
     "quote": "겨울 축제로는 평창송어축제 , 해운대 빛축제 , 대관령 눈꽃축제 를 추천해요. 평창송어축제는 얼음낚시를, 해운대 빛축제는 겨울 바다의 야경을, 대관령 눈꽃축제…"
+   }
+  ],
+  "br": [
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "보령 머드축제 (7월 중순 ~ 하순)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "보령머드축제 (충남 보령)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "보령머드축제 (충남 보령)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "days": [],
+    "quote": "보령 머드축제, 부산 바다축제 등 물놀이와 체험을 함께 즐길 수 있습니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "보령머드축제 (충남 보령)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "days": [],
+    "quote": "여름 축제 : 보령 머드축제는 세계적인 축제로 자리 잡아 7월 여행의 필수 코스로 꼽힙니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "보령머드축제 (충남 보령)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "보령머드축제 (충남 보령)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "days": [
+     "7-24",
+     "8-9"
+    ],
+    "quote": "여름 : 보령머드축제가 2026년 7월 24일~8월 9일, 17일간 충남 보령 대천해수욕장 일원에서 열렸습니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "보령머드축제 (충남 보령)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general-2",
+    "q": "세계적으로 유명한 축제나 이벤트 뭐가 있어?",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "days": [],
+    "quote": "보령 머드축제 : 진흙 체험으로 유명해요."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "life-best-general-2",
+    "q": "국내에서 할 수 있는 이색 체험 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "days": [],
+    "quote": "보령 머드런 : 보령 머드축제 기간인 2026년 7월에 열리는 진흙탕 장애물 러닝이에요."
    }
   ],
   "hu": [
@@ -3570,6 +4089,329 @@
     "quote": "겨울 축제로는 평창송어축제 , 해운대 빛축제 , 대관령 눈꽃축제 를 추천해요. 평창송어축제는 얼음낚시를, 해운대 빛축제는 겨울 바다의 야경을, 대관령 눈꽃축제…"
    }
   ],
+  "bf": [
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "days": [],
+    "quote": "부산불꽃축제는 광안대교를 배경으로 하는 대규모 불꽃쇼로, 야경과 데이트에 적합합니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "days": [],
+    "quote": "부산불꽃축제 (광안리 중심)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "부산불꽃축제 (부산 광안리)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "days": [],
+    "quote": "부산불꽃축제"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "days": [],
+    "quote": "부산불꽃축제를 가장 잘 볼 만한 명당은 관람 목적에 따라 광안리해수욕장, 황령산·금련산, 이기대, 동백섬 등 다양한 선택지가 있습니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "days": [],
+    "quote": "한국에서 하나만 고르라면 부산불꽃축제 추천해! 광안리 바다에 광안대교까지 배경으로 들어와서 풍경이 정말 시원하고, 축제다운 분위기도 좋아. (m.visitko…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "days": [],
+    "quote": "부산불꽃축제 를 추천해요. 광안대교와 부산 밤바다를 배경으로 불꽃을 감상할 수 있지만, 2026년 행사는 이미 종료됐습니다. 지금 불꽃쇼를 볼 수 있는 곳으로…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "days": [],
+    "quote": "부산불꽃축제를 가장 잘 볼 만한 곳은 관람 목적과 선호하는 분위기에 따라 광안리해수욕장, 이기대, 동백섬, 또는 황령산 등 다양한 장소가 있습니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "days": [],
+    "quote": "대한민국에서는 서울세계불꽃축제 와 부산불꽃축제가 양대 대표 축제로 꼽히며, 바다와 다리 뷰를 원하면 부산, 도심 야경과 화려한 해외 팀 연출을 원하면 서울이 …"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "days": [],
+    "quote": "지금 볼 수 있는 축제 중에서는 파주 운정호수공원 불꽃축제 가 가장 무난해요. 다만 부산불꽃축제는 광안대교와 밤바다를 함께 볼 수 있어 대표적인 불꽃축제로 꼽…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "days": [],
+    "quote": "부산불꽃축제 광안리해수욕장 불꽃을 가장 가까이에서 보고 광안대교와 함께 즐길 수 있는 메인 무대입니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "days": [
+     "11-7"
+    ],
+    "quote": "2026 부산불꽃축제는 11월 7일 토요일 부산 광안리해수욕장 일원에서 열렸어요."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "불꽃축제는 국내에서 가장 규모가 크고 유명한 ‘서울 세계불꽃축제(여의도)’ 와 ‘부산 불꽃축제(광안리)’ 가 대표적입니다. 각각 매력적인 포인트와 명당이 다르…"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "days": [],
+    "quote": "하나만 꼽자면 부산 광안리 요. 광안대교와 바다를 배경으로 불꽃을 봐서 풍경이 시원하고, 축제 분위기도 좋아요. 부산불꽃축제는 광안리뿐 아니라 해운대·이기대 …"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "days": [],
+    "quote": "국내에서는 서울세계불꽃축제 , 부산불꽃축제 , 포항국제불빛축제 세 곳이 대표적이라 어디를 고르든 만족도가 높아요. 취향에 따라 가장 볼 만한 곳이 달라집니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "days": [],
+    "quote": "서울세계불꽃축제와 부산불꽃축제 주요 관람 포인트"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "days": [],
+    "quote": "부산불꽃축제 명당 비교"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general-2",
+    "q": "세계적으로 유명한 축제나 이벤트 뭐가 있어?",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "days": [],
+    "quote": "부산 불꽃축제 : 해변을 배경으로 한 대규모 불꽃놀이예요."
+   }
+  ],
+  "sf": [
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "days": [],
+    "quote": "서울세계불꽃축제 (여의도 중심)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "한화와 함께하는 서울세계불꽃축제 (서울 여의도)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "days": [],
+    "quote": "서울세계불꽃축제(여의도 기준) 기준으로 “제일 볼 만한 곳”은 현장감을 원하면 여의도 한강공원, 정면 구도와 여유·야경을 함께 챙기려면 이촌 한강공원이나 사육…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "days": [],
+    "quote": "서울세계불꽃축제는 한강을 무대로 여러 팀이 순서대로 연출하는 국내 최대급 행사로, 여의도나 이촌한강공원에서 관람할 수 있습니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "days": [
+     "9-5"
+    ],
+    "quote": "현재 시점(2026년 12월 중순) 기준으로 가장 가까운 대형 불꽃축제는 강릉 주문진의 새해 불꽃놀이이고, 서울 한강 불꽃축제는 다음 일정이 아직 확인되지 않…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "국내에서 가장 대표적이고 규모가 큰 불꽃축제는 단연 가을에 개최되는 ‘서울 세계불꽃축제(여의도 불꽃축제)’ 입니다. 이 축제를 기준으로 목적과 취향에 따라 가…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "days": [],
+    "quote": "서울에서 편하게 보고 싶으면: 여의도 서울세계불꽃축제 — 한강을 배경으로 보는 큰 행사야. (hangang.seoul.go.kr)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "days": [],
+    "quote": "한국 기준으로는 서울세계불꽃축제"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "days": [],
+    "quote": "지금은 12월이라 올해 서울세계불꽃축제(10월)는 이미 끝났습니다. 다음 행사를 기다리신다면 아래 명당 정보를 참고하시면 됩니다. 다만 다음 해 일정과 관람 …"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "국내에서 가장 규모가 크고 대표적인 불꽃축제인 ‘서울세계불꽃축제(여의도 불꽃축제)’ 를 기준으로 가장 볼 만한 명당과 관람 팁을 정리해 드립니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "days": [],
+    "quote": "대한민국에서는 서울세계불꽃축제 와 부산불꽃축제가 양대 대표 축제로 꼽히며, 바다와 다리 뷰를 원하면 부산, 도심 야경과 화려한 해외 팀 연출을 원하면 서울이 …"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "days": [],
+    "quote": "서울세계불꽃축제 여의도 한강공원 한강을 무대로 여러 팀이 순서대로 연출하는 국내 최대급 행사입니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "days": [],
+    "quote": "서울 (세계불꽃축제, 한강)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "days": [],
+    "quote": "불꽃축제는 국내에서 가장 규모가 크고 유명한 ‘서울 세계불꽃축제(여의도)’ 와 ‘부산 불꽃축제(광안리)’ 가 대표적입니다. 각각 매력적인 포인트와 명당이 다르…"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "days": [],
+    "quote": "대신 규모감과 한강 야경 을 원하면 서울 여의도 불꽃축제가 더 잘 맞을 수 있어요. 다만 인파가 정말 많습니다. (festival.seoul.go.kr)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "days": [],
+    "quote": "국내에서는 서울세계불꽃축제 , 부산불꽃축제 , 포항국제불빛축제 세 곳이 대표적이라 어디를 고르든 만족도가 높아요. 취향에 따라 가장 볼 만한 곳이 달라집니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-4",
+    "q": "불꽃축제 어디가 제일 볼 만해?",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "days": [],
+    "quote": "서울세계불꽃축제와 부산불꽃축제 주요 관람 포인트"
+   }
+  ],
   "ss": [
    {
     "week": "2026-12-27",
@@ -3823,6 +4665,216 @@
   },
   {
    "week": "2026-12-27",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Claude Haiku 5.5",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "GPT-6 Luna",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Google AI Overviews",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Naver AI Tab",
+   "dated": true,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Claude Haiku 5.5",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "GPT-6 Luna",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Google AI Overviews",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Naver AI Briefing",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Claude Haiku 5.5",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "GPT-6 Luna",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Google AI Overviews",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Naver AI Tab",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Naver AI Briefing",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "GPT-6 Luna",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Google AI Overviews",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Naver AI Tab",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-3",
+   "q": "벚꽃 축제 어디가 좋아?",
+   "model": "Naver AI Briefing",
+   "dated": false,
+   "ids": [
+    "jh"
+   ]
+  },
+  {
+   "week": "2026-12-27",
    "slug": "cultural-best-general",
    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
    "model": "Claude Haiku 5.5",
@@ -3848,8 +4900,12 @@
    "model": "Gemini 3.5 Flash-Lite",
    "dated": false,
    "ids": [
+    "ad",
+    "jj",
     "hc",
-    "dg"
+    "dg",
+    "br",
+    "jh"
    ]
   },
   {
@@ -3922,10 +4978,13 @@
    "model": "Gemini 3.5 Flash-Lite",
    "dated": false,
    "ids": [
+    "jj",
     "se",
     "hc",
     "pc",
-    "gh"
+    "br",
+    "gh",
+    "jh"
    ]
   },
   {
@@ -3988,8 +5047,12 @@
    "model": "Gemini 3.5 Flash-Lite",
    "dated": false,
    "ids": [
+    "ad",
+    "jj",
     "hc",
-    "tb"
+    "tb",
+    "br",
+    "jh"
    ]
   },
   {
@@ -4054,11 +5117,14 @@
    "dated": true,
    "ids": [
     "hc",
+    "ad",
     "gh",
     "yp",
     "se",
     "pc",
-    "hu"
+    "hu",
+    "br",
+    "jh"
    ]
   },
   {
@@ -4069,7 +5135,11 @@
    "dated": false,
    "ids": [
     "cw",
-    "hc"
+    "ad",
+    "jj",
+    "hc",
+    "br",
+    "jh"
    ]
   },
   {
@@ -4120,7 +5190,239 @@
    "model": "Naver AI Briefing",
    "dated": false,
    "ids": [
-    "se"
+    "se",
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Claude Haiku 5.5",
+   "dated": false,
+   "ids": [
+    "sf",
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "sf",
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Google AI Overviews",
+   "dated": true,
+   "ids": [
+    "sf"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Naver AI Tab",
+   "dated": false,
+   "ids": [
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Naver AI Briefing",
+   "dated": false,
+   "ids": [
+    "sf",
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "sf"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "sf"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "GPT-6 Luna",
+   "dated": false,
+   "ids": [
+    "sf",
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Google AI Overviews",
+   "dated": false,
+   "ids": [
+    "sf"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Naver AI Tab",
+   "dated": false,
+   "ids": [
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Naver AI Briefing",
+   "dated": false,
+   "ids": [
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Claude Haiku 5.5",
+   "dated": false,
+   "ids": [
+    "sf"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "sf"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Google AI Overviews",
+   "dated": false,
+   "ids": [
+    "sf",
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Naver AI Tab",
+   "dated": false,
+   "ids": [
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Naver AI Briefing",
+   "dated": false,
+   "ids": [
+    "sf",
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "sf",
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "sf",
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "GPT-6 Luna",
+   "dated": false,
+   "ids": [
+    "sf",
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Google AI Overviews",
+   "dated": false,
+   "ids": [
+    "sf",
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Naver AI Tab",
+   "dated": false,
+   "ids": [
+    "sf",
+    "bf"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-4",
+   "q": "불꽃축제 어디가 제일 볼 만해?",
+   "model": "Naver AI Briefing",
+   "dated": false,
+   "ids": [
+    "bf"
    ]
   },
   {
@@ -4132,10 +5434,12 @@
    "ids": [
     "hc",
     "gh",
+    "jj",
     "yp",
     "se",
     "pc",
-    "yd"
+    "yd",
+    "br"
    ]
   },
   {
@@ -4145,9 +5449,12 @@
    "model": "Gemini 3.5 Flash-Lite",
    "dated": false,
    "ids": [
+    "jj",
     "se",
     "hc",
-    "gh"
+    "br",
+    "gh",
+    "jh"
    ]
   },
   {
@@ -4219,9 +5526,12 @@
    "model": "Gemini 3.5 Flash-Lite",
    "dated": false,
    "ids": [
+    "jj",
     "hc",
     "pc",
-    "tb"
+    "tb",
+    "br",
+    "jh"
    ]
   },
   {
@@ -4287,10 +5597,13 @@
    "ids": [
     "hc",
     "gw",
+    "ad",
     "gh",
+    "jj",
     "yp",
     "se",
-    "hu"
+    "hu",
+    "br"
    ]
   },
   {
@@ -4387,8 +5700,11 @@
    "dated": false,
    "ids": [
     "hc",
+    "jj",
     "se",
-    "hu"
+    "hu",
+    "br",
+    "jh"
    ]
   },
   {
@@ -4444,6 +5760,27 @@
     "se",
     "hp",
     "hu"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "events-best-general-2",
+   "q": "세계적으로 유명한 축제나 이벤트 뭐가 있어?",
+   "model": "Claude Haiku 5.5",
+   "dated": false,
+   "ids": [
+    "bf",
+    "br"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "life-best-general-2",
+   "q": "국내에서 할 수 있는 이색 체험 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": false,
+   "ids": [
+    "br"
    ]
   },
   {
@@ -4783,7 +6120,9 @@
  ],
  "stat": {
   "answers": 1859,
-  "festival": 81,
-  "dated": 46
+  "festival": 126,
+  "dated": 50,
+  "ice": 50,
+  "icy": 13
  }
 }
