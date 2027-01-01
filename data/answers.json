@@ -1,0 +1,3942 @@
+{
+ "latest": "2026-12-27",
+ "complete": true,
+ "rule": "786d46f9",
+ "said": {
+  "gh": [
+   {
+    "week": "2026-12-27",
+    "slug": "places-best-general",
+    "q": "주말에 가볼 만한 곳 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울 광화문 : 서울라이트 광화문이 2027년 1월 3일까지 열리고, 광화문 미디어파사드와 빛 조형물을 볼 수 있어요. 서울 종로구 광화문 및 광화문광장에서 …"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "places-best-general",
+    "q": "주말에 가볼 만한 곳 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "광화문 마켓과 서울라이트 광화문: 광화문 마켓은 12월 11일부터 2027년 1월 10일까지 광화문광장과 세종로공원 일대에서 무료로 입장할 수 있도록 운영됩니…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "places-best-general",
+    "q": "주말에 가볼 만한 곳 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울라이트 광화문 : 광화문 미디어파사드와 빛 조형물을 볼 수 있고, 2026년 12월 11일부터 2027년 1월 3일까지 열려요. 연말 야경 산책에 적당해요…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "places-best-general",
+    "q": "주말에 가볼 만한 곳 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "광화문광장 → 청계천 산책 : 광화문 마켓과 서울라이트 광화문을 보고, 청계천 서울빛초롱축제까지 이어서 둘러보세요. 저녁 나들이에 좋아요. (news.seou…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울라이트 광화문 (서울 종로구): 12월 11일부터 2027년 1월 10일까지 열립니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "서울빛초롱축제 & 서울라이트 DDP (서울)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "서울라이트 광화문·DDP: 초대형 미디어 파사드 쇼와 연말 카운트다운 행사"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "quote": "서울빛초롱축제·서울라이트 광화문 (서울) : 두 행사 모두 2027년 1월 전후까지 열려요. 도심 야경을 보며 가볍게 다녀오기 좋습니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "서울빛초롱축제 & 서울라이트 광화문 (서울 중구·종로구)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울빛초롱축제·서울라이트 광화문 (서울) : 도심 빛축제를 원하면 좋은 선택입니다. 서울빛초롱축제는 2026년 12월 11일부터 2027년 1월 31일까지입니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "서울빛초롱축제 & 서울라이트 광화문 (서울). 12월 11일 개막하는 서울의 대표 겨울 야간 축제입니다. 청계천 일대의 전통·현대 등불 전시(서울빛초롱축제 ,…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울 겨울 축제 : 강남아이즈 미디어 윈터페스타(2026.12.03~12.27), 서울라이트 광화문(2026.12.11~2027.01.10), 서울빛초롱축제(…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "서울빛초롱축제 & 서울라이트 DDP (서울)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "광화문 마켓과 광화문 미디어파사드, 청계천 서울빛초롱축제, DDP 서울라이트를 묶어 둘러보기 좋아요. 마켓·광화문 빛 행사는 2027년 1월 10일까지 , 청…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "서울라이트 DDP 겨울"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "서울라이트 DDP 겨울 서울 12.17 \\~ 12.31 DDP에서 즐기는 겨울 빛 축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울라이트 광화문·DDP : 광화문은 12월 11일부터 1월 10일까지, DDP는 12월 17일부터 31일까지 진행됩니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "서울라이트 DDP 겨울 (서울 중구)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "도심에서 즐길 수 있는 행사로는 광화문 마켓이나 서울라이트 DDP 겨울 축제 등이 있습니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울라이트 광화문 (서울 종로구) : 2027년 1월 10일까지 열립니다. 광화문광장 일대의 빛 조형물을 감상할 수 있습니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "서울빛초롱축제 & 서울라이트 광화문·DDP"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "서울윈터페스티벌 (서울라이트 광화문·서울빛초롱축제 등). 2026년 12월 11일 개막해 내년 1월 31일까지 광화문광장, 청계천, DDP, 뚝섬한강공원 일대…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "광화문마켓과 서울라이트 광화문"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울라이트 광화문 (서울 종로) : 2026.12.11~2027.01.10 기간입니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "특징. 서울의 겨울을 대표하는 초대형 도심 축제로, 광화문광장 미디어파사드(서울라이트 광화문), 크리스마스 소품과 먹거리를 즐길 수 있는 광화문 마켓, 청계천…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "서울빛초롱축제 & 서울라이트 광화문"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "서울빛초롱축제 & 서울라이트 광화문"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "서울빛초롱축제 (서울 청계천). 2026년 12월 11일부터 2027년 1월 31일까지 청계광장~삼일교 일대에서 열립니다. 매일 오후 6시~11시 점등되며 도…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울라이트 DDP 2026 겨울 : 12월 17일부터 31일까지 미디어파사드 축제가 펼쳐지고, 보신각에서는 12월 31일 밤 제야의 종 타종행사가 있습니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "서울라이트 광화문 (2026.12.11 ~ 2027.01.10, 서울 종로구): 광화문 일대에서 펼쳐지는 미디어파사드 빛 축제예요."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울라이트 광화문 : 광화문광장에서 빛과 미디어아트를 볼 수 있어요. 12월 11일부터 내년 1월 10일까지 열려요."
+   }
+  ],
+  "hp": [
+   {
+    "week": "2026-12-27",
+    "slug": "places-best-general",
+    "q": "주말에 가볼 만한 곳 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "전남 함평 : 함평 겨울빛축제가 12월 31일까지 이어져요. 빛의 정원과 대형 크리스마스트리가 볼거리예요."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "places-best-general",
+    "q": "주말에 가볼 만한 곳 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "함평 겨울빛축제 (전남): 빛의 정원, 대형 크리스마스트리가 볼거리이며 기간은 12월 18일부터 31일까지입니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "places-best-general",
+    "q": "주말에 가볼 만한 곳 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "함평 겨울빛축제 : 2026년 12월 18일부터 31일까지 열리며, 빛의 정원과 대형 크리스마스트리가 볼거리예요. (출처: viewus 기사)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "quote": "지금 열리는 겨울 빛축제"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "함평 겨울빛축제 전라남도 함평군 12.18 \\~ 12.31 야경, 가족여행"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "함평 겨울빛축제 전남 함평군 12월 18일 \\~ 12월 31일, 미디어아트 전시"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "전남 함평에서는 함평 겨울빛축제가 12월 18일부터 31일까지 진행됩니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "함평 겨울빛축제 — 전남 함평"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "서울라이트 DDP 겨울 서울 12.17 \\~ 12.31 DDP에서 즐기는 겨울 빛 축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "함평 겨울빛축제 : 12월 18일부터 31일까지 전남 함평에서 열립니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "함평 겨울빛축제 — 빛 구경하며 남도 여행"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "함평 겨울빛축제 (전남 함평군): 12월 18일 ~ 12월 31일, 함평엑스포공원에서 대형 트리와 미디어아트, 소원 배 띄우기 등을 운영합니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "함평 겨울빛축제 전남 미디어아트 전시 및 축제 12월 18일 \\~ 12월 31일"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "해운대 빛축제 & 광복로 겨울빛 트리축제. 따뜻한 남쪽 바다와 함께 연말 분위기를 즐기고 싶다면 부산 해운대 해수욕장 일대와 중구 광복로에서 현재 진행 중인 …"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "전남 담양 산타축제와 함평 겨울빛축제"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "함평 겨울빛축제 전남 함평 12월 18일 \\~ 12월 31일 야경·가족여행"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "함평 겨울빛축제 (전남 함평) : 12.18(금) ~ 12.31(목)에 열립니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "함평 겨울빛축제 전남 함평 12/18 \\~ 12/31 화려한 조명, 야간 볼거리"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "함평 겨울빛축제 (전남) : 공원과 도심의 빛 풍경을 함께 보고 싶다면 추천할 만하며, 2026.12.31까지 열립니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "겨울 축제로는 서울빛초롱축제 , 함평 겨울빛축제 , 대천겨울바다사랑축제 를 추천해요. 서울빛초롱축제는 청계천에서 등불과 빛 조형물을 감상할 수 있고, 함평 겨…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "함평 겨울빛축제(전남) : 12.18~12.31 기간에 함평엑스포공원 및 읍 시가지 일원에서 열리며 요금은 무료예요."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "빛 구경·연말 나들이 — 함평 겨울빛축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "함평 겨울빛축제 빛/크리스마스 2026.12.18 \\~ 2026.12.31 함평엑스포공원 일원 대형 조형물, 미디어아트, 다양한 체험이 있으며 무료입니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "부산 및 전남 겨울 빛 축제 일정과 특징"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "함평 겨울빛축제 빛의 정원, 미디어아트 12/18 \\~ 12/31 함평엑스포공원 및 시가지 연말 데이트, 가족 야경 여행"
+   }
+  ],
+  "im": [
+   {
+    "week": "2026-12-27",
+    "slug": "places-best-general",
+    "q": "주말에 가볼 만한 곳 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "전북 임실 산타축제 : 임실치즈테마파크에서 12월 25일~27일 산타축제가 열려요. 눈썰매와 빙어잡기 등 겨울 체험을 즐길 수 있어요. 치즈붕어빵 같은 먹거리…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "places-best-general",
+    "q": "주말에 가볼 만한 곳 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "임실 산타축제 : 2026년 12월 25일부터 27일까지 임실치즈테마파크에서 열리고, 눈썰매와 빙어잡기 같은 체험이 있어요. (출처: viewus 기사)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "임실 산타축제 (전북 임실). 12월 15일부터 28일까지 임실치즈테마파크에서 열립니다. 유럽풍 건물과 대형 트리, 산타 퍼레이드 및 치즈 체험 프로그램이 어…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "& 한겨울 분천 산타마을 축제. 아이들과 동심을 느끼고 싶다면 전북 임실치즈테마파크 일원에서 크리스마스 연휴(12월 25일~27일)에 열리는 임실 산타축제 Q…"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "임실 산타축제 (전북 임실치즈테마파크)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "임실 산타축제"
+   }
+  ],
+  "se": [
+   {
+    "week": "2026-12-20",
+    "slug": "places-best-general",
+    "q": "주말에 가볼 만한 곳 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "청계천 서울빛초롱축제: 12월 11일부터 시작되는 야간 산책 코스로 좋습니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "places-best-general",
+    "q": "주말에 가볼 만한 곳 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "광화문광장 → 청계천 산책 : 광화문 마켓과 서울라이트 광화문을 보고, 청계천 서울빛초롱축제까지 이어서 둘러보세요. 저녁 나들이에 좋아요. (news.seou…"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "places-best-general",
+    "q": "주말에 가볼 만한 곳 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울빛초롱축제·광화문 마켓 : 청계천을 따라 걸으며 보는 무료 빛 축제예요. 12월 11일부터 열리는데, 기간은 2026년 12월 11일(금)~2027년 1월…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "travel-attractions-best-general",
+    "q": "국내 관광 명소 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "겨울 축제 및 야경 서울빛초롱축제, 부산 광복로 겨울빛 트리축제 빛 조형물과 미디어아트를 감상할 수 있습니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "travel-attractions-best-general-4",
+    "q": "데이트하기 좋은 명소 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "청계천: 도심 한가운데서 차 소리를 벗어나 물길을 따라 걷기 좋은 산책로입니다. 특히 2026 서울빛초롱축제(2027년 1월 31일까지) 기간 중에는 청계광장…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "travel-attractions-best-general-4",
+    "q": "데이트하기 좋은 명소 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "청계천: 도심 속에서 물소리를 들으며 걷기 좋은 대표적인 무료 산책로입니다. 특히 2026 서울빛초롱축제가 진행 중(2027년 1월 31일까지, 매일 18:0…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "travel-attractions-best-general-4",
+    "q": "데이트하기 좋은 명소 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "청계천: 12월부터 1월까지 '서울빛초롱축제 '가 열려 청계광장부터 삼일교까지 화려한 한지 등불과 미디어아트를 보며 무료로 낭만적인 밤 산책을 즐길 수 있습니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울빛초롱축제 (서울 중구): 2026.12.11~2027.01.31 일정입니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "서울빛초롱축제. 도심 속에서 가볍게 즐기기 좋은 연말연시 빛축제로 2026년 12월 11일부터 2027년 1월 31일까지 청계천 일대에서 진행됩니다. 전통 한…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "서울에서는 서울빛초롱축제나 광화문 마켓 등 빛과 관련된 축제를 즐길 수 있습니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "서울빛초롱축제 & 서울라이트 DDP (서울)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "서울빛초롱축제 & 청계천의 빛: 청계천 물길을 따라 이어지는 전통 등불과 화려한 빛 조형물 산책"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "quote": "서울빛초롱축제·서울라이트 광화문 (서울) : 두 행사 모두 2027년 1월 전후까지 열려요. 도심 야경을 보며 가볍게 다녀오기 좋습니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "지금(2026년 12월~2027년 1월) 방문하기 좋은 국내 대표 지역 축제로는 서울빛초롱축제 와 화천산천어축제 를 가장 추천합니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "서울 빛초롱축제"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "서울에서는 서울빛초롱축제와 광화문 마켓이 겨울밤의 분위기를 즐길 수 있게 합니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울빛초롱축제·서울라이트 광화문 (서울) : 도심 빛축제를 원하면 좋은 선택입니다. 서울빛초롱축제는 2026년 12월 11일부터 2027년 1월 31일까지입니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "제 추천 한 곳만 고르자면: 편하게 야경과 여행을 즐기려면 부산 , 직접 체험하고 놀고 싶다면 화천 이에요. 빛축제와 연말 분위기를 원하면 12월 11일~20…"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "서울빛초롱축제 & 서울라이트 광화문 (서울). 12월 11일 개막하는 서울의 대표 겨울 야간 축제입니다. 청계천 일대의 전통·현대 등불 전시(서울빛초롱축제 ,…"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "월에 가볼 만한 축제로 양평빙송어축제 , 논산양촌곶감축제 , 서울빛초롱축제 를 추천해요. 양평에서는 빙어와 송어잡이를, 논산에서는 곶감과 지역 먹거리를 즐길 …"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "서울빛초롱축제는 겨울철 도심에서 빛 조형물과 등을 감상하며 산책하기 좋은 야간 행사입니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울 겨울 축제 : 강남아이즈 미디어 윈터페스타(2026.12.03~12.27), 서울라이트 광화문(2026.12.11~2027.01.10), 서울빛초롱축제(…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "서울빛초롱축제 & 서울라이트 DDP (서울)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "광화문 마켓과 광화문 미디어파사드, 청계천 서울빛초롱축제, DDP 서울라이트를 묶어 둘러보기 좋아요. 마켓·광화문 빛 행사는 2027년 1월 10일까지 , 청…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "서울빛초롱축제 &"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "서울빛초롱축제 서울 12.11 \\~ 1.31 도심 속 겨울 야경과 빛 조형물 감상"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울빛초롱축제 : 서울 중구에서 12월 11일부터 1월 31일까지 열립니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "서울빛초롱축제 & 광화문 마켓 (서울 종로구·중구)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "서울빛초롱축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "서울빛초롱축제 서울 도심 속 겨울 야경 및 빛 조형물 12월 11일 \\~ 1월 31일"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울빛초롱축제 (서울 중구) : 12월 11일부터 2027년 1월 31일까지입니다. 서울빛초롱축제 2026.12.11~2027.01.31 서울특별시 중구로 안…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "서울빛초롱축제 & 서울라이트 광화문·DDP"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "광화문 마켓, 서울빛초롱축제, 미디어파사드 등이 이어져서 연말 데이트나 도심 나들이에 좋아요. 청계천 빛초롱은 매일 18:00~23:00 운영합니다. (new…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "서울윈터페스티벌 (서울라이트 광화문·서울빛초롱축제 등). 2026년 12월 11일 개막해 내년 1월 31일까지 광화문광장, 청계천, DDP, 뚝섬한강공원 일대…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "올해 남은 기간에는 서울빛초롱축제 , 해운대빛축제 , 담양 산타축제 를 추천해요. 서울과 부산에서는 빛 조형물을 감상할 수 있고, 담양에서는 크리스마스 공연과…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "서울빛초롱축제 서울 12월 11일 \\~ 2027년 1월 31일 빛축제·야경"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울빛초롱축제 (서울 중구) : 2026.12.11~2027.01.31까지 열립니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "서울윈터페스티벌 / 서울빛초롱축제 (서울)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "특징. 서울의 겨울을 대표하는 초대형 도심 축제로, 광화문광장 미디어파사드(서울라이트 광화문), 크리스마스 소품과 먹거리를 즐길 수 있는 광화문 마켓, 청계천…"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "올해 남은 기간에는 부산 해운대 빛축제 , 서울빛초롱축제 , 부산 광복로 겨울빛 트리축제 를 추천해요. 각각 겨울 바다와 빛 조형물, 청계천의 등불, 크리스마…"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "서울빛초롱축제 서울 12/11 \\~ 1/31 청계천 등불, 야간 전시"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울빛초롱축제 : 2026.12.11~2027.1.31 기간에 청계천 일대 빛 조형물과 미디어아트를 관람하는 행사이며 무료입니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "서울빛초롱축제 & 서울라이트 광화문"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "서울윈터페스타 서울 광화문광장·청계천 등 2026.12.11. ~ 2027.01.31. 서울빛초롱축제, 미디어파사드, 온기마켓 등 야간 빛 축제(연인·친구)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "겨울 축제로는 서울빛초롱축제 , 함평 겨울빛축제 , 대천겨울바다사랑축제 를 추천해요. 서울빛초롱축제는 청계천에서 등불과 빛 조형물을 감상할 수 있고, 함평 겨…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "서울빛초롱축제와 아침고요수목원 오색별빛정원전은 도심이나 근교에서 빛과 감성을 즐기기에 좋습니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울빛초롱축제 : 청계천 일대에서 열리며 12.11~01.31 기간에 점등 시간은 18:00~23:00이고 관람료는 무료예요. 같은 시기 광화문 미디어파사드,…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "서울빛초롱축제 & 서울라이트 광화문"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "서울빛초롱축제 (서울 청계천). 2026년 12월 11일부터 2027년 1월 31일까지 청계광장~삼일교 일대에서 열립니다. 매일 오후 6시~11시 점등되며 도…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "겨울 축제로는 부산 해운대의 해운대 빛축제 , 서울 청계천의 서울빛초롱축제 , 강원 평창의 평창송어축제 를 추천해요. 빛 조형물을 감상하거나 송어 얼음낚시를 …"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "서울빛초롱축제 빛/미디어아트 2026.12.11 \\~ 2027.01.31 서울 청계천, 청계광장 무료 관람 가능하며 빛 작품 감상에 적합합니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "서울빛초롱축제·청계천의 빛 : 청계천에서 빛 축제가 이어지는데, 서울빛초롱축제는 12월 11일부터 2027년 1월 31일까지이고 청계천의 빛은 12월 31일까…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "서울윈터페스티벌 — 도심에서 가볍게 즐기기 좋아요. 광화문·청계천·DDP 등에서 빛 전시와 마켓을 볼 수 있고, 2026년 12월 11일~2027년 1월 31…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": true,
+    "quote": "월 겨울 축제로는 가평 아침고요수목원 오색별빛정원전 , 서울빛초롱축제 , 논산양촌곶감축제 를 추천해요. 오색별빛정원전은 2027년 3월 14일까지, 서울빛초롱…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "서울빛초롱축제는 청계광장부터 삼일교까지 빛 조형물이 이어지며 무료로 관람 가능하고, 광화문 마켓과 함께 연말 데이트 코스로 추천됩니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "서울 빛초롱축제 & 광화문 마켓"
+   }
+  ],
+  "on": [
+   {
+    "week": "2026-12-20",
+    "slug": "places-best-general",
+    "q": "주말에 가볼 만한 곳 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "온천천 빛축제 (부산): 2026년 12월 18일부터 2027년 2월 10일까지 온천천 산책로에서 열립니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "온천천 빛축제 (부산): 2026.12.18~2027.02.10 동안 열립니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "온천천 빛축제 : 2026.12.18~2027.02.10, 부산광역시 동래구에서 열립니다."
+   }
+  ],
+  "gw": [
+   {
+    "week": "2026-12-06",
+    "slug": "places-best-general",
+    "q": "주말에 가볼 만한 곳 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "광복로 겨울빛 트리축제(중구) : 12월 4일부터 2027년 1월 31일까지 열리는 원도심 크리스마스 조명 축제예요."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "travel-attractions-best-general",
+    "q": "국내 관광 명소 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "겨울 축제 및 야경 서울빛초롱축제, 부산 광복로 겨울빛 트리축제 빛 조형물과 미디어아트를 감상할 수 있습니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "광복로 겨울빛 트리축제 부산광역시 중구 12월 4일 \\~ 1월 31일, 겨울빛 트리 축제"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "광복로 겨울빛 트리축제 (부산) : 2026.12.04 ~ 2027.01.31 부산광역시 중구로 기간이 길어요."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "부산 광복로 겨울빛 트리축제"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "광복로 겨울빛 트리축제 부산 중구 2026. 12. 4. \\~ 2026. 12. 26. 빛 축제"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "해운대 빛축제 & 광복로 겨울빛 트리축제 (부산). 겨울 바다의 낭만과 도심의 화려한 트리를 동시에 즐길 수 있습니다. 해운대 빛축제 는 2027년 1월 10…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "광복로 겨울빛 트리축제 부산 12.04 \\~ 1.31 부산 광복로 일대의 트리 축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "광복로 겨울빛 트리축제는 2027년 1월 31일까지, 해운대 빛축제는 2027년 1월 10일까지예요. 남포동 쇼핑·먹거리와 묶으려면 광복로 , 바닷가 산책까지…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "광복로 겨울빛 트리축제 부산 빛과 트리 조명 관람 12월 4일 \\~ 1월 31일"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "광복로 겨울빛 트리축제 (부산 중구) : 2027년 1월 31일까지 진행됩니다. 해운대와 함께 부산 겨울 나들이 코스로 묶기 좋습니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "해운대빛축제는 2027년 1월 10일까지 , 광복로 겨울빛 트리축제는 2027년 1월 31일까지 열려요."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "해운대 빛축제 & 광복로 겨울빛 트리축제. 따뜻한 남쪽 바다와 함께 연말 분위기를 즐기고 싶다면 부산 해운대 해수욕장 일대와 중구 광복로에서 현재 진행 중인 …"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "부산 해운대빛축제와 광복로 겨울빛 트리축제"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "광복로 겨울빛 트리축제 — 부산 중구, 2027년 1월 31일까지"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "해운대 빛축제 & 광복로 겨울빛 트리축제 (부산)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "올해 남은 기간에는 부산 해운대 빛축제 , 서울빛초롱축제 , 부산 광복로 겨울빛 트리축제 를 추천해요. 각각 겨울 바다와 빛 조형물, 청계천의 등불, 크리스마…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "광복로 겨울빛 트리축제 (부산) : 2026년 12월 4일~2027년 1월 31일, 부산 중구 광복로 및 광복중앙로 일대에서 대형 트리와 거리 조명을 볼 수 …"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "광복로 겨울빛 트리축제(부산) : 12.04~01.31 기간에 부산 광복로, 광복중앙로 일원에서 열리는 연말 분위기의 겨울빛 트리 축제입니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "광복로 겨울빛 트리축제 : 12월 4일부터 2027년 1월 31일까지 부산 중구 광복로와 광복중앙로 일대에서 열립니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "부산 광복로 겨울빛 트리축제 : 부산 도심 트리 축제로, 12.04~01.31 기간에 부산 광복로, 광복중앙로 일원에서 열려요."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "광복로 겨울빛 트리축제"
+   }
+  ],
+  "yp": [
+   {
+    "week": "2026-12-06",
+    "slug": "places-best-general",
+    "q": "주말에 가볼 만한 곳 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "양평빙송어축제 : 얼음낚시 체험을 할 수 있는 겨울 축제예요. 2026.12.05~2027.03.07 기간에 열리고 있습니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "양평빙송어축제 (경기 양평): 얼음낚시를 즐길 수 있고, 2026.12.05 ~ 2027.03.07 동안 운영됩니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "양평빙송어축제 (경기 양평) : 2026.12.05 ~ 2027.03.07 경기도 양평군으로 겨울 내내 즐길 수 있어요."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "양평빙송어축제 경기 양평군 2026. 12. 5. \\~ 2027. 3. 7. 낚시·가족체험"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "양평빙송어축제 (경기 양평) : 2026년 12월 5일부터 2027년 3월 7일까지 긴 기간 열립니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "월에 가볼 만한 축제로 양평빙송어축제 , 논산양촌곶감축제 , 서울빛초롱축제 를 추천해요. 양평에서는 빙어와 송어잡이를, 논산에서는 곶감과 지역 먹거리를 즐길 …"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "겨울 얼음 축제 : 평창송어축제(2027.01.01~2027.01.31, 강원 평창군)와 얼음나라화천 산천어축제(2027.01.09~2027.01.31, 강원…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "양평빙송어축제 : 경기 양평에서 2026년 12월 5일부터 2027년 3월 7일까지 열려 기간이 길어 여유 있게 가기 좋습니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "양평빙송어축제 경기 빙어 체험 축제 12월 5일 \\~ 2027년 3월 7일"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "양평빙송어축제 (경기 양평) : 12월 5일부터 2027년 3월 7일까지 열립니다. 얼음낚시 같은 체험형 행사를 원하면 적합합니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "양평빙송어축제 — 아이와 함께 겨울 체험"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "양평빙송어축제. 12월 5일 개막해 내년 3월 7일까지 경기도 양평군에서 열립니다. 수도권에서 가깝고 얼음낚시 등 겨울철 이색 액티비티를 체험하기 좋습니다. …"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "양평빙송어축제는 낚시와 가족 체험을 즐길 수 있는 축제로, 2027년 3월 7일까지 진행됩니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "양평빙송어축제 (경기 양평) : 2026.12.5(토) ~ 2027.3.7(일)까지 열리는 겨울 체험형 축제입니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "양평빙송어축제 — 경기 양평, 12월 5일~2027년 3월 7일"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "양평빙송어축제 (경기 양평군 봉상2리 일원)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "양평빙송어축제"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "양평빙송어축제 경기 양평 12/5 \\~ 3/7 빙어·송어 체험, 눈썰매"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "양평빙송어축제 : 2026.12.05~2027.03.07, 경기도 양평군. 다만 체험별로 요금이 따로 붙는 형태이니 방문 전에 확인하세요."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "양평빙송어축제 — 아이들과 얼음낚시·송어 잡기·눈썰매를 체험하기 좋아요. 2026년 12월 5일~2027년 3월 7일 진행 예정이고, 유료 체험이 있어요. (…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "양평빙송어축제 (2026.12.05 ~ 2027.03.07, 경기 양평군): 빙어·송어 체험과 겨울 놀이를 즐길 수 있는 체험형 축제예요."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "양평빙송어축제 : 12.5(토) – 3.7(일) 기간이라 긴 기간 여유 있게 갈 수 있어요. 체험별로 유료예요."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "양평빙송어축제"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "양평빙송어축제 빙어/송어 체험 12/5 \\~ 3/7 경기도 양평군 수미마을 아이와 함께하는 가족"
+   }
+  ],
+  "pc": [
+   {
+    "week": "2026-12-06",
+    "slug": "attractions-families-ko",
+    "q": "가족이 가기 좋은 명소는?",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "quote": "강원 : 강원랜드보다는 평창 송어축제, 양양 서피비치처럼 계절 체험과 해변을 함께 즐길 수 있어요."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "평창송어축제 (강원 평창): 2027.1.1~1.31로 확정됐고, 얼음낚시로 송어를 잡는 축제입니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "평창송어축제 2027년 1월 8일~2월 9일, 강원 평창 가족과 함께 낚시나 겨울 놀이를 해보고 싶을 때. 얼음낚시 외에도 텐트낚시·실내낚시 등 선택지가 있어…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "평창송어축제. 얼음 위에서 붉은 살이 차진 송어를 낚고 즉석에서 회나 구이로 맛볼 수 있는 축제로 평창송어축제 공식 홈페이지 기준 2027년 1월 8일(금)부…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "겨울철 체험을 원한다면 강원도의 화천산천어축제나 평창송어축제 등을 고려해 볼 수 있습니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "평창송어축제 : 2027년 1월 1일부터 1월 31일까지 열릴 예정입니다(평창군)."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "평창송어축제 (강원 평창)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "quote": "평창송어축제 : 2027년 1월 한 달간 열려요. 맨손 송어 잡기 같은 체험이 인기예요."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "평창송어축제"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "평창 송어축제"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "평창송어축제 (강원 평창) : 2027년 1월 1일부터 31일까지 열리는 얼음낚시 축제입니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "평창송어축제 & 대관령눈꽃축제 (강원 평창). 평창송어축제 는 2027년 1월 1일부터 31일까지 진부면 오대천에서 열리며, 바람을 막아주는 텐트 낚시(온라인…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "겨울 얼음 축제 : 평창송어축제(2027.01.01~2027.01.31, 강원 평창군)와 얼음나라화천 산천어축제(2027.01.09~2027.01.31, 강원…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "겨울철에는 얼음낚시 축제가 대표적이며, 화천 산천어축제, 평창송어축제, 홍천강 꽁꽁축제가 있습니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "평창 송어축제 (강원 평창)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "평창송어축제"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "평창송어축제 : 관광공사에는 2027.1.1~1.31로 등록돼 있지만, 주최 홈페이지는 이전 회차를 표시하고 있어 최종 공지를 확인하셔야 합니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "평창 송어축제"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "평창송어축제 — 2027년 1월 8일~2월 9일 . 얼음낚시와 송어 체험을 제대로 해보고 싶을 때 좋아요. 텐트낚시는 공식 홈페이지에서 온라인 예약을 안내하고…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "올겨울(2026~2027 시즌) 가볼 만한 국내 대표 겨울 축제로는 도심에서 야경을 즐기는 서울윈터페스타와 액티비티가 풍부한 평창 송어축제 를 가장 추천합니다…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "평창 송어축제 얼음낚시와 송어 맛보기 등 겨울 체험 활동적인 여행자, 가족여행"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "평창송어축제 : 얼음낚시와 송어 체험을 할 수 있는 축제로, 2027.1.1~1.31 일정이 확정된 상태예요."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "평창 송어축제 / 홍천강 꽁꽁축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "송어낚시·눈놀이 — 평창송어축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "평창송어축제: 2027년 1월 1일부터 31일까지 진부면 오대천 일원에서 열립니다. 추위를 피해 즐길 수 있는 텐트낚시 구역이 별도로 마련되어 있으며, 인근 …"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "겨울 축제로는 부산 해운대의 해운대 빛축제 , 서울 청계천의 서울빛초롱축제 , 강원 평창의 평창송어축제 를 추천해요. 빛 조형물을 감상하거나 송어 얼음낚시를 …"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "평창 송어축제는 2027년 1월 1일부터 1월 31일까지 진행되며, 텐트낚시, 눈썰매 등 가족 단위 체험이 가능합니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "quote": "1월에는 화천산천어축제, 평창송어축제 같은 대표적인 겨울 축제도 있습니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "평창 송어축제"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "평창송어축제 (2027.01.01 ~ 2027.01.31, 강원 평창군): 새해부터 오대천 일대에서 송어 얼음·텐트 낚시를 즐길 수 있어요."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "평창송어축제는 1월 1일부터 31일까지 열리며, 얼음낚시, 텐트낚시, 맨손잡기 등 다양한 송어 체험을 즐길 수 있습니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "평창 송어축제"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "평창송어축제 — 2027년 1월 1일~31일"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "송어축제장: 얼음 위 송어낚시와 잡은 송어를 바로 구이나 회로 맛볼 수 있어 가족 단위 나들이에 잘 어울려요. (공식 사이트: 평창송어축제 )"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "겨울 축제로는 평창송어축제 , 해운대 빛축제 , 대관령 눈꽃축제 를 추천해요. 평창송어축제는 얼음낚시를, 해운대 빛축제는 겨울 바다의 야경을, 대관령 눈꽃축제…"
+   }
+  ],
+  "po": [
+   {
+    "week": "2026-12-27",
+    "slug": "travel-attractions-best-general",
+    "q": "국내 관광 명소 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "포천 백운계곡 — 가족과 눈썰매·얼음썰매 같은 겨울 체험을 하고 싶을 때 좋아요. 동장군축제는 2026년 12월 24일~2027년 2월 9일 예정입니다. (k…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "포천 백운계곡 동장군축제. 수도권에서 당일치기로 다녀오기 좋은 겨울 축제로 2026년 12월 24일 개막해 2027년 2월 9일까지 운영됩니다. 계곡의 거대한…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "포천 백운계곡 동장군축제 — 경기 포천, 12월 24일~2027년 2월 9일"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "포천 백운계곡 동장군축제 (경기 포천시)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "수도권에서 당일치기로 가고 싶으면 — 포천 백운계곡 동장군축제"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": true,
+    "quote": "눈썰매를 타고 싶다면 포천백운계곡 동장군축제 가 잘 맞아요. 2026년 12월 24일부터 2027년 2월 9일까지 경기도 포천 백운계곡에서 열리며, 눈썰매 등…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "포천백운계곡 동장군축제"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "포천 백운계곡 동장군축제 경기도 포천시 12.24 \\~ 2.9 얼음 트리, 눈썰매 등 겨울 놀이 체험"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "포천백운계곡 동장군축제"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "포천백운계곡 동장군축제"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "포천 백운계곡 동장군축제 — 12월 24일~2027년 2월 9일 . 눈썰매·얼음썰매와 얼음낚시 등 겨울 놀이 중심이라 가족 나들이에 추천해요. 얼음 체험은 날…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "포천 백운계곡 동장군축제 체험/눈/얼음 2026.12.24 \\~ 2027.02.09 경기도 포천시 눈썰매, 얼음썰매, 송어낚시 등 활동적인 체험이 가능합니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "포천 백운계곡 동장군축제는 눈썰매, 얼음썰매, 얼음낚시 등 다양한 체험 프로그램이 준비되어 있어 가족 나들이로 적합합니다."
+   }
+  ],
+  "hc": [
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "얼음나라화천 산천어축제 (강원 화천): 2027.1.9~1.31로 확정됐습니다. 운영시간은 09:00~18:00이며, 밤낚시는 18:00~21:00에 따로 운…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "화천산천어축제 (1월)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "화천 산천어축제 2027년 1월 9~31일, 강원 화천 얼음낚시와 눈·얼음 놀이를 제대로 즐기고 싶을 때. 산천어 낚시뿐 아니라 얼음썰매·눈썰매와 야간 조명도…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "얼음나라화천 산천어축제. 대한민국 대표 겨울 축제로 얼음나라화천 산천어축제 공식 홈페이지에 따르면 2027년 1월 9일(토)부터 1월 31일(일)까지 강원 화…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "겨울철 체험을 원한다면 강원도의 화천산천어축제나 평창송어축제 등을 고려해 볼 수 있습니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "quote": "화천산천어축제 : 1월 9~31일로 공개돼 있습니다. 얼음낚시 같은 겨울 체험을 원하면 좋습니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "화천산천어축제 (강원 화천)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "얼음나라 화천 산천어축제 — 강원 화천, 2027년 1월 9~31일"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "화천 산천어축제 : 2027년 1월 9일부터 31일까지 열려요. Hwacheon Sancheoneo Ice Festival January 9 to 31, 20…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "화천산천어축제 (강원 화천)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "겨울 축제다운 체험을 원하면 — 화천 산천어축제"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "지금(2026년 12월~2027년 1월) 방문하기 좋은 국내 대표 지역 축제로는 서울빛초롱축제 와 화천산천어축제 를 가장 추천합니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "얼음나라 화천 산천어축제 (강원 화천) : 2027년 1월 9일부터 31일까지 열리며, 얼음나라화천 산천어축제 2027.01.09 ~ 2027.01.31 강원…"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "화천산천어축제 (강원 화천)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "화천 산천어축제 — 강원 화천"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "얼음나라화천 산천어축제 (강원 화천). 2027년 1월 9일부터 31일까지 열리는 대한민국 대표 겨울 축제입니다. 얼음낚시와 산천어 맨손잡기, 잡은 산천어 구…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "겨울 얼음 축제 : 평창송어축제(2027.01.01~2027.01.31, 강원 평창군)와 얼음나라화천 산천어축제(2027.01.09~2027.01.31, 강원…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "화천산천어축제 (강원 화천)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "겨울철에는 얼음낚시 축제가 대표적이며, 화천 산천어축제, 평창송어축제, 홍천강 꽁꽁축제가 있습니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "화천 산천어축제 : 2027년 1월 9일부터 31일까지 열립니다. 얼음낚시 같은 겨울 체험을 원하면 좋은 선택입니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "화천 산천어축제 (강원 화천)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "화천 산천어축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "겨울철 체험을 원한다면 화천 산천어축제와 같이 얼음낚시를 즐길 수 있는 축제가 있습니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "얼음나라 화천 산천어축제 (강원 화천) : 자료에는 1.9(토) ~ 1.31(일)로 나와 있습니다. 다만 이 일정은 2027년 행사로 보이므로, 공식 발표를 …"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "얼음나라화천 산천어축제"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "화천 산천어축제 (강원 화천) : 1.9(토) ~ 1.31(일) 일정으로, 겨울 축제의 대표격입니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "얼음나라화천 산천어축제 (강원 화천)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "화천 산천어축제 : 대표적인 겨울 축제입니다. 2027년 1월 9일~31일, 9시~18시 운영이며 밤낚시는 18시~21시, 유료입니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "화천 산천어축제"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "짜릿한 손맛과 얼음판 액티비티 (평창 송어축제 & 화천 산천어축제). 평창 송어축제는 얼음 위 낚시뿐만 아니라 바람을 막아주는 텐트 낚시와 맨손 잡기, 얼음 …"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "화천 산천어축제 얼음 위에서 산천어 낚시 체험 및 북유럽 감성 체험 가족여행, 체험 활동 선호자"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "화천산천어축제 : 국내 대표 겨울축제로, 지난 2026년 축제는 1월 10일 개막해 2월 1일까지 23일간 열렸어요. 2027년 일정은 검색 결과에서 확인되지…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "화천 산천어축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "얼음낚시·겨울 액티비티 — 화천 산천어축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "화천 산천어축제: 2027년 1월 9일부터 31일까지 화천천 일원에서 개최됩니다. 산천어 얼음낚시와 맨손잡기, 눈썰매 등을 즐길 수 있으며 잡은 산천어는 즉석…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "화천 산천어축제 는 얼음낚시와 맨손잡기 외에 얼음썰매와 눈썰매를 즐길 수 있어요. 철원 한탄강 얼음트레킹 은 얼음 위를 걸으며 겨울 협곡 풍경을 감상할 수 있…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "화천 산천어축제는 산천어 얼음낚시와 맨손잡기 등 다양한 프로그램을 제공하며 2027년 1월 9일부터 1월 31일까지 진행됩니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "quote": "1월에는 화천산천어축제, 평창송어축제 같은 대표적인 겨울 축제도 있습니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "화천 산천어축제"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "화천 산천어축제 — 겨울 축제다운 얼음낚시와 눈놀이를 제대로 즐기고 싶을 때 추천해요. 2027년 1월 9일~31일 개최 예정입니다. (mcst.go.kr)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "얼음나라 화천산천어축제 (2027.01.09 ~ 2027.01.31, 강원 화천군): 얼음낚시, 맨손잡기, 눈썰매 등 다양한 겨울 프로그램이 마련돼요."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "화천 산천어축제는 1월 9일부터 31일까지 화천천 일대에서 열리며, 얼음낚시를 통해 산천어를 잡는 것이 대표적인 볼거리입니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "화천 산천어축제 : 1월 대표 축제예요. 얼음 위에 설치된 수백 개의 구멍에서 송어를 낚는 진풍경으로 유명합니다. 2027년 1월 9일~31일로 공개되어 있어요."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "화천 산천어축제"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "화천 산천어축제 — 2027년 1월 9일~31일"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "화천 산천어축제: 얼음낚시와 맨손잡기 체험을 비롯해 얼음조각 전시, 야간 조명길 등 볼거리와 놀거리가 풍부한 대표적인 겨울 축제예요."
+   }
+  ],
+  "cw": [
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "철원 한탄강 얼음트레킹 (강원 철원): 2027년 1월 16일부터 2월 14일까지 열리는 것으로 등록돼 있습니다. 다만 지난 시즌 실제 기간은 1/17~1/2…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "풍경과 걷기를 좋아하면 — 철원 한탄강 얼음트레킹"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "철원 한탄강 얼음 트레킹 축제 (강원 철원)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "눈꽃 축제를 선호한다면 대관령 눈꽃축제나 태백산 눈축제를 추천하며, 활동적인 여행을 원한다면 철원 한탄강 얼음트레킹 축제도 좋습니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "철원 한탄강 얼음트레킹 축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "철원 한탄강 얼음트레킹 축제 : 2027.1.16~2.14 일정으로 공공데이터 등록 기준이며 변동 가능합니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "화천 산천어축제 는 얼음낚시와 맨손잡기 외에 얼음썰매와 눈썰매를 즐길 수 있어요. 철원 한탄강 얼음트레킹 은 얼음 위를 걸으며 겨울 협곡 풍경을 감상할 수 있…"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "철원 한탄강 얼음트레킹 축제"
+   }
+  ],
+  "gj": [
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "겨울공주 군밤축제 (충남 공주): 2027년 1월 20일부터 24일까지 5일간 금강신관공원 및 미르섬에서 열립니다. 군밤을 직접 구워 먹는 체험이 중심입니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "겨울공주 군밤축제 2027년 1월 20~24일, 충남 공주 추위에 오래 노출되는 건 부담스럽고, 먹거리와 가벼운 체험을 즐기고 싶을 때. 대형 화로에서 알밤을…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": true,
+    "quote": "겨울공주 군밤축제 는 2027년 1월 20일부터 24일까지 공주금강신관공원과 미르섬에서 열립니다. 대형 화로에서 공주알밤을 직접 구워 먹는 체험이 있어요."
+   }
+  ],
+  "tb": [
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "태백산 눈축제 (강원 태백): 2027년 1월 30일부터 2월 9일까지 11일간 열리며, 대형 눈조각과 태백산 설경을 볼 수 있습니다. 다른 자료에는 2월 7…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "태백산 눈축제. 초대형 눈조각 전시와 태백산 설경 산행을 함께 즐길 수 있는 축제로 태백산 눈축제 공식 홈페이지 기준 2027년 1월 30일(토)부터 2월 9…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": true,
+    "quote": "월 초에 간다면 경북 영양의 꽁꽁겨울축제 를 추천해요. 2027년 1월 8일부터 24일까지 현리 빙상장에서 열리며, 얼음낚시와 눈썰매를 즐길 수 있습니다. 1…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "태백산 눈축제 — 강원 태백, 2027년 1월 30일~2월 9일"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "태백산 눈축제 (강원 태백)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "태백산 눈축제"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "눈꽃 축제를 선호한다면 대관령 눈꽃축제나 태백산 눈축제를 추천하며, 활동적인 여행을 원한다면 철원 한탄강 얼음트레킹 축제도 좋습니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "태백산 눈축제 (강원 태백)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "태백산 눈축제"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "태백산 눈축제 — 2027년 1월 30일~2월 9일 . 눈조각과 태백산 겨울 풍경을 함께 즐기고 싶은 분께 추천해요. (yna.co.kr)"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "태백산 눈축제 강원 태백시 태백산국립공원 등 2027.01.31. ~ 2027.02.08. 웅장한 눈 조각 작품 감상 및 태백산 설경 산행"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "태백산 눈축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "태백산 눈축제는 2027년 1월 30일부터 2월 9일까지 열리며, 대형 눈조각과 설경 감상이 주요 볼거리입니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "태백산 눈축제"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "태백산 눈축제 (2027.01.30 ~ 2027.02.09, 강원 태백시): 설경과 눈조각을 함께 감상하기 좋아요."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "quote": "태백산 눈축제 : 눈 조각 작품들과 태백산 눈꽃을 만끽하며 겨울의 낭만을 느낄 수 있는 1월 대표 축제예요. 등반대회도 함께 열려요."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "태백산 눈축제"
+   }
+  ],
+  "yd": [
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "영동곶감축제 (충북 영동): 2027.01.22 ~ 2027.01.24 일정입니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "영동곶감축제 2027년 1월 22~24일, 충북 영동 지역 특산물 구경과 시식, 겨울 간식 체험이 목적일 때. 곶감 판매·디저트 만들기·빙어잡기 같은 프로그램…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "영동곶감축제 : 2027.01.22~2027.01.24, 충청북도 영동군에서 열리며, 1월 말 나들이로 좋아요."
+   }
+  ],
+  "dg": [
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "평창 대관령눈꽃축제 (1월 말 ~ 2월 초)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "평창송어축제 & 대관령눈꽃축제 (강원 평창). 평창송어축제 는 2027년 1월 1일부터 31일까지 진부면 오대천에서 열리며, 바람을 막아주는 텐트 낚시(온라인…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "눈꽃 축제를 선호한다면 대관령 눈꽃축제나 태백산 눈축제를 추천하며, 활동적인 여행을 원한다면 철원 한탄강 얼음트레킹 축제도 좋습니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "대관령눈꽃축제 강원 평창군 대관령면 2027.01.29. ~ 2027.02.09. 대형 눈 조각 전시, 설경 트레킹, 전통 겨울 놀이 체험"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "대관령 눈꽃축제 눈 조형물 감상 및 겨울 왕국 같은 설경 체험 커플 여행, 인생 사진 촬영 선호자"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "대관령눈꽃축제 : 눈의 고장 대관령 설원에서 열리는 축제로, 현재 2027.1.15~1.24 일정이 예년 기준 예상으로 나와 있습니다."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "대관령눈꽃축제 (2027.01.29 ~ 2027.02.09, 강원 평창군): 눈조각과 겨울 놀이를 즐길 수 있는 대표 눈꽃 축제예요."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "대관령눈꽃축제는 1월 29일부터 2월 9일까지 예정되어 있으며, 대형 눈 조각 전시와 겨울 스포츠 체험을 할 수 있습니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "대관령눈꽃축제: 눈과 얼음 풍경을 즐기며 겨울 분위기를 느끼기 좋고, 눈썰매 등 체험을 챙겨가면 더 재미있게 즐길 수 있어요."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "겨울 축제로는 평창송어축제 , 해운대 빛축제 , 대관령 눈꽃축제 를 추천해요. 평창송어축제는 얼음낚시를, 해운대 빛축제는 겨울 바다의 야경을, 대관령 눈꽃축제…"
+   }
+  ],
+  "hu": [
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "부산 해운대 빛축제. 겨울 바다와 화려한 조명이 어우러지는 축제로 해운대구청 문화관광에 따르면 2026년 11월 28일부터 2027년 1월 10일까지 해운대해…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "해운대 빛축제 부산광역시 11.28 \\~ 01.10 겨울 바다, 야경"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "해운대 빛축제 — 부산, 2027년 1월 10일까지"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "해운대 빛축제 (부산 해운대구)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "해운대 빛축제 (부산) : 2026년 11월 28일부터 2027년 1월 10일까지 열리고 무료예요. Haeundae Light Festival November…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "바다 구경과 야경을 함께 원하면 — 부산 해운대 빛축제"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "해운대 빛축제 (부산 해운대구)"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "해운대 빛축제 부산 해운대구 2026. 11. 28. \\~ 2027. 1. 10. 겨울바다·야경"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "해운대 빛축제 (부산) : 현재 진행 중이며 2026.11.28(토) ~ 2027.1.10(일) 일정입니다. 바다와 어우러진 조명을 보고 싶다면 좋습니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "해운대 빛축제 — 부산"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general",
+    "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "해운대 빛축제 & 광복로 겨울빛 트리축제 (부산). 겨울 바다의 낭만과 도심의 화려한 트리를 동시에 즐길 수 있습니다. 해운대 빛축제 는 2027년 1월 10…"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "해운대빛축제 — 부산 해운대"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "해운대 빛축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "해운대 빛축제 : 부산에서 11월 28일부터 2027년 1월 10일까지 진행됩니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "광복로 겨울빛 트리축제는 2027년 1월 31일까지, 해운대 빛축제는 2027년 1월 10일까지예요. 남포동 쇼핑·먹거리와 묶으려면 광복로 , 바닷가 산책까지…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "해운대 빛축제 (부산 해운대구)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "부산 해운대빛축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "해운대 빛축제 부산 빛과 트리 조명 관람 11월 28일 \\~ 1월 31일"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "해운대 빛축제 (부산 해운대구) : 11월 28일부터 2027년 1월 10일까지 열리고, 현재 진행 중입니다. 진행 중으로 표시된 인기 행사이며, 겨울 바다 …"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "해운대 빛축제"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "해운대빛축제는 2027년 1월 10일까지 , 광복로 겨울빛 트리축제는 2027년 1월 31일까지 열려요."
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "해운대 빛축제 & 광복로 겨울빛 트리축제. 따뜻한 남쪽 바다와 함께 연말 분위기를 즐기고 싶다면 부산 해운대 해수욕장 일대와 중구 광복로에서 현재 진행 중인 …"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "올해 남은 기간에는 서울빛초롱축제 , 해운대빛축제 , 담양 산타축제 를 추천해요. 서울과 부산에서는 빛 조형물을 감상할 수 있고, 담양에서는 크리스마스 공연과…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": true,
+    "quote": "해운대 빛축제 부산 11월 28일 \\~ 2027년 1월 10일 겨울 바다·야경"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "해운대 빛축제 (부산 해운대) : 2026.11.28(토) ~ 2027.1.10(일) 일정으로, 부산 여행과 겸하기 좋습니다."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "해운대 빛축제 (부산)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "해운대 빛축제 — 부산, 2027년 1월 10일까지"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": false,
+    "quote": "해운대 빛축제 & 광복로 겨울빛 트리축제 (부산)"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "올해 남은 기간에는 부산 해운대 빛축제 , 서울빛초롱축제 , 부산 광복로 겨울빛 트리축제 를 추천해요. 각각 겨울 바다와 빛 조형물, 청계천의 등불, 크리스마…"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "해운대 빛축제 부산 11/28 \\~ 1/10 바다, 미디어아트, 빛 조형물"
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "해운대 빛축제 (부산) : 2026.11.28~2027.1.10 동안 열리고 무료입니다. 겨울 바다를 배경으로 빛 터널과 대형 조형물을 감상할 수 있습니다."
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "해운대 빛축제 (부산)"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "해운대 빛축제 (부산 해운대구). 2026년 11월 28일부터 2027년 1월 10일까지 구남로와 해운대해수욕장 일대에서 진행됩니다. 겨울 바다를 배경으로 한…"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "겨울 축제로는 부산 해운대의 해운대 빛축제 , 서울 청계천의 서울빛초롱축제 , 강원 평창의 평창송어축제 를 추천해요. 빛 조형물을 감상하거나 송어 얼음낚시를 …"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": true,
+    "quote": "해운대 빛축제 — 바다 산책과 조명 구경을 같이 하고 싶다면 추천해요. 해운대해수욕장과 구남로 일대에서 2026년 11월 28일~2027년 1월 10일 , 무…"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "부산 해운대 빛축제"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "겨울 축제로는 평창송어축제 , 해운대 빛축제 , 대관령 눈꽃축제 를 추천해요. 평창송어축제는 얼음낚시를, 해운대 빛축제는 겨울 바다의 야경을, 대관령 눈꽃축제…"
+   }
+  ],
+  "ss": [
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "GPT-6 Luna",
+    "dated": false,
+    "quote": "수성빛예술제 — 대구 수성못"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "수성빛예술제 & 성남동 눈꽃축제 . 영남권에서는 12월 24일 개막해 24~25일 저녁 400대 드론 공연이 예정된 대구 수성못 일원의 수성빛예술제와, 12월…"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Tab",
+    "dated": false,
+    "quote": "대구 수성빛예술제"
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "대구 수성빛예술제 빛 예술작품, 드론아트쇼 12/24 \\~ 1/3 대구 수성못 크리스마스 데이트"
+   }
+  ],
+  "hg": [
+   {
+    "week": "2026-12-27",
+    "slug": "events-best-general",
+    "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "겨울철에는 얼음낚시 축제가 대표적이며, 화천 산천어축제, 평창송어축제, 홍천강 꽁꽁축제가 있습니다."
+   },
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "홍천강 꽁꽁축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Gemini 3.5 Flash-Lite",
+    "dated": false,
+    "quote": "평창 송어축제 / 홍천강 꽁꽁축제"
+   },
+   {
+    "week": "2026-12-20",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "홍천강 꽁꽁축제: 2027년 1월 8일부터 24일까지 홍천강변 일원에서 진행됩니다. 인삼을 먹여 키운 '인삼송어' 낚시와 가족 실내낚시터가 특징이며, 수도권에…"
+   },
+   {
+    "week": "2026-12-13",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Google AI Overviews",
+    "dated": true,
+    "quote": "홍천강 꽁꽁축제 (2027.01.08 ~ 2027.01.24, 강원 홍천군): 인삼송어 낚시와 겨울 체험이 열리는 축제예요."
+   },
+   {
+    "week": "2026-12-06",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": false,
+    "quote": "홍천강 꽁꽁축제 : 강이 얼면 열리는 축제로, 가족 단위 방문객에게 특히 인기가 많아요."
+   }
+  ],
+  "sj": [
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Claude Haiku 5.5",
+    "dated": true,
+    "quote": "상주곶감축제 (경북) : 2027년 1월 22일~24일 개최 예정입니다."
+   }
+  ],
+  "cy": [
+   {
+    "week": "2026-12-27",
+    "slug": "cultural-best-general-5",
+    "q": "겨울 축제 추천해 줘",
+    "model": "Naver AI Briefing",
+    "dated": false,
+    "quote": "청양 칠갑산 얼음분수축제는 거대한 얼음분수와 얼음 조형물을 배경으로 사진을 남기기 좋은 곳입니다."
+   }
+  ]
+ },
+ "all": [
+  {
+   "week": "2026-12-27",
+   "slug": "places-best-general",
+   "q": "주말에 가볼 만한 곳 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "gh",
+    "hp",
+    "im"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "places-best-general",
+   "q": "주말에 가볼 만한 곳 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "gh",
+    "se",
+    "hp",
+    "on"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "places-best-general",
+   "q": "주말에 가볼 만한 곳 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "gh",
+    "hp",
+    "im"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "places-best-general",
+   "q": "주말에 가볼 만한 곳 추천해 줘",
+   "model": "GPT-6 Luna",
+   "dated": false,
+   "ids": [
+    "gh",
+    "se"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "places-best-general",
+   "q": "주말에 가볼 만한 곳 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "gw",
+    "yp",
+    "se"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "attractions-families-ko",
+   "q": "가족이 가기 좋은 명소는?",
+   "model": "Claude Haiku 5.5",
+   "dated": false,
+   "ids": [
+    "pc"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "travel-attractions-best-general",
+   "q": "국내 관광 명소 추천해 줘",
+   "model": "GPT-6 Luna",
+   "dated": true,
+   "ids": [
+    "po"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "travel-attractions-best-general",
+   "q": "국내 관광 명소 추천해 줘",
+   "model": "Naver AI Briefing",
+   "dated": false,
+   "ids": [
+    "gw",
+    "se"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "travel-attractions-best-general-4",
+   "q": "데이트하기 좋은 명소 추천해 줘",
+   "model": "Google AI Overviews",
+   "dated": true,
+   "ids": [
+    "se"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "travel-attractions-best-general-4",
+   "q": "데이트하기 좋은 명소 추천해 줘",
+   "model": "Google AI Overviews",
+   "dated": true,
+   "ids": [
+    "se"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "travel-attractions-best-general-4",
+   "q": "데이트하기 좋은 명소 추천해 줘",
+   "model": "Google AI Overviews",
+   "dated": false,
+   "ids": [
+    "se"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "hc",
+    "gh",
+    "cw",
+    "gj",
+    "yp",
+    "se",
+    "pc",
+    "on",
+    "tb",
+    "yd",
+    "hp"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "hc",
+    "dg"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "GPT-6 Luna",
+   "dated": true,
+   "ids": [
+    "gj",
+    "hc",
+    "pc",
+    "yd"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Google AI Overviews",
+   "dated": true,
+   "ids": [
+    "po",
+    "hc",
+    "se",
+    "pc",
+    "tb",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Naver AI Tab",
+   "dated": true,
+   "ids": [
+    "tb"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Naver AI Briefing",
+   "dated": false,
+   "ids": [
+    "se",
+    "hp",
+    "hc",
+    "pc",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "hc",
+    "pc"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "se",
+    "hc",
+    "pc",
+    "gh"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "GPT-6 Luna",
+   "dated": true,
+   "ids": [
+    "po",
+    "hc",
+    "tb",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Google AI Overviews",
+   "dated": false,
+   "ids": [
+    "po",
+    "gh",
+    "se",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Naver AI Briefing",
+   "dated": true,
+   "ids": [
+    "gw",
+    "hp"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "gw",
+    "gh",
+    "yp",
+    "se",
+    "hc",
+    "pc",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "hc",
+    "tb"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "GPT-6 Luna",
+   "dated": false,
+   "ids": [
+    "po",
+    "cw",
+    "hc",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Google AI Overviews",
+   "dated": false,
+   "ids": [
+    "gh",
+    "se",
+    "hc",
+    "pc",
+    "tb",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Naver AI Tab",
+   "dated": false,
+   "ids": [
+    "gw",
+    "se",
+    "pc"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Naver AI Briefing",
+   "dated": true,
+   "ids": [
+    "gw",
+    "yp",
+    "se",
+    "hp",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "hc",
+    "gh",
+    "yp",
+    "se",
+    "pc",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "cw",
+    "hc"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "GPT-6 Luna",
+   "dated": true,
+   "ids": [
+    "se",
+    "hc",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Google AI Overviews",
+   "dated": true,
+   "ids": [
+    "hc",
+    "gw",
+    "gh",
+    "se",
+    "dg",
+    "pc",
+    "im",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Naver AI Tab",
+   "dated": true,
+   "ids": [
+    "po",
+    "yp",
+    "se"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general",
+   "q": "국내 지역 축제 중에 가볼 만한 거 추천해 줘",
+   "model": "Naver AI Briefing",
+   "dated": false,
+   "ids": [
+    "se"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "hc",
+    "gh",
+    "yp",
+    "se",
+    "pc",
+    "yd"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "se",
+    "hc",
+    "gh"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "GPT-6 Luna",
+   "dated": true,
+   "ids": [
+    "se",
+    "hp",
+    "hu",
+    "ss",
+    "gh"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Google AI Overviews",
+   "dated": false,
+   "ids": [
+    "po",
+    "se",
+    "hu",
+    "gh"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Naver AI Briefing",
+   "dated": false,
+   "ids": [
+    "cw",
+    "po",
+    "gw",
+    "se",
+    "hc",
+    "hg",
+    "dg",
+    "pc",
+    "tb",
+    "hp",
+    "gh"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "gh",
+    "yp",
+    "se",
+    "hp",
+    "hc",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "hc",
+    "pc",
+    "tb"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "GPT-6 Luna",
+   "dated": true,
+   "ids": [
+    "gw",
+    "hp",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Google AI Overviews",
+   "dated": true,
+   "ids": [
+    "se",
+    "hp",
+    "hu",
+    "gh"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Naver AI Tab",
+   "dated": false,
+   "ids": [
+    "se",
+    "hc",
+    "pc",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Naver AI Briefing",
+   "dated": true,
+   "ids": [
+    "gw",
+    "yp",
+    "se",
+    "hp",
+    "hc",
+    "hu",
+    "gh"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "hc",
+    "gw",
+    "gh",
+    "yp",
+    "se",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "po",
+    "hc",
+    "gh",
+    "se",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "GPT-6 Luna",
+   "dated": true,
+   "ids": [
+    "gw",
+    "yp",
+    "se",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Google AI Overviews",
+   "dated": true,
+   "ids": [
+    "gw",
+    "gh",
+    "yp",
+    "se",
+    "im",
+    "hu",
+    "ss",
+    "hp"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Naver AI Tab",
+   "dated": false,
+   "ids": [
+    "gw",
+    "gh",
+    "se",
+    "hp",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Naver AI Briefing",
+   "dated": true,
+   "ids": [
+    "yp",
+    "se",
+    "hp",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "gh",
+    "yp",
+    "se",
+    "hp",
+    "hc",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "hc",
+    "se",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "GPT-6 Luna",
+   "dated": true,
+   "ids": [
+    "gw",
+    "yp",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Google AI Overviews",
+   "dated": false,
+   "ids": [
+    "gw",
+    "gh",
+    "yp",
+    "se",
+    "im",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Naver AI Tab",
+   "dated": false,
+   "ids": [
+    "po",
+    "gw",
+    "yp",
+    "se",
+    "hu",
+    "ss"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "events-best-general",
+   "q": "올해 가볼 만한 국내 축제나 행사 추천해 줘",
+   "model": "Naver AI Briefing",
+   "dated": false,
+   "ids": [
+    "yp",
+    "se",
+    "hp",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "gw",
+    "se",
+    "hp",
+    "hc",
+    "pc",
+    "hu",
+    "sj"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "cw",
+    "gh",
+    "se",
+    "hc",
+    "hg",
+    "pc",
+    "tb"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "GPT-6 Luna",
+   "dated": true,
+   "ids": [
+    "po",
+    "pc",
+    "tb"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Google AI Overviews",
+   "dated": true,
+   "ids": [
+    "se",
+    "hc",
+    "dg",
+    "pc",
+    "tb"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Naver AI Tab",
+   "dated": true,
+   "ids": [
+    "gj",
+    "se",
+    "hp"
+   ]
+  },
+  {
+   "week": "2026-12-27",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Naver AI Briefing",
+   "dated": false,
+   "ids": [
+    "cy",
+    "se",
+    "hc",
+    "dg",
+    "pc"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "cw",
+    "gw",
+    "se",
+    "hp",
+    "hc",
+    "dg",
+    "pc"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "gh",
+    "se",
+    "hc",
+    "hg",
+    "pc",
+    "tb",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "GPT-6 Luna",
+   "dated": false,
+   "ids": [
+    "hp",
+    "hc",
+    "pc"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Google AI Overviews",
+   "dated": true,
+   "ids": [
+    "se",
+    "hc",
+    "hg",
+    "pc",
+    "hu",
+    "gh"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Naver AI Tab",
+   "dated": false,
+   "ids": [
+    "cw",
+    "se",
+    "hc",
+    "pc",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-20",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Naver AI Briefing",
+   "dated": true,
+   "ids": [
+    "po",
+    "se",
+    "hp",
+    "hc",
+    "pc",
+    "tb"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "gw",
+    "yp",
+    "se",
+    "hc",
+    "pc",
+    "on",
+    "gh"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "hc",
+    "pc",
+    "tb"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "GPT-6 Luna",
+   "dated": true,
+   "ids": [
+    "yp",
+    "se",
+    "hc",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Google AI Overviews",
+   "dated": true,
+   "ids": [
+    "hc",
+    "gh",
+    "yp",
+    "hg",
+    "dg",
+    "pc",
+    "tb"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Naver AI Tab",
+   "dated": true,
+   "ids": [
+    "se",
+    "im"
+   ]
+  },
+  {
+   "week": "2026-12-13",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Naver AI Briefing",
+   "dated": true,
+   "ids": [
+    "po",
+    "se",
+    "hc",
+    "dg",
+    "pc"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Claude Haiku 5.5",
+   "dated": true,
+   "ids": [
+    "gw",
+    "gh",
+    "yp",
+    "hc",
+    "hg",
+    "tb"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Gemini 3.5 Flash-Lite",
+   "dated": false,
+   "ids": [
+    "cw",
+    "se",
+    "hc",
+    "pc",
+    "tb",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "GPT-6 Luna",
+   "dated": true,
+   "ids": [
+    "hc",
+    "pc"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Google AI Overviews",
+   "dated": false,
+   "ids": [
+    "hc",
+    "dg",
+    "pc"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Naver AI Tab",
+   "dated": false,
+   "ids": [
+    "gw",
+    "yp",
+    "hp",
+    "dg",
+    "pc",
+    "hu"
+   ]
+  },
+  {
+   "week": "2026-12-06",
+   "slug": "cultural-best-general-5",
+   "q": "겨울 축제 추천해 줘",
+   "model": "Naver AI Briefing",
+   "dated": false,
+   "ids": [
+    "yp",
+    "hp",
+    "ss"
+   ]
+  }
+ ],
+ "stat": {
+  "answers": 1859,
+  "festival": 81,
+  "dated": 46
+ }
+}
