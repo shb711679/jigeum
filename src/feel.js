@@ -10,3 +10,5 @@ export const left = (m) => `${m >= 60 ? `${Math.floor(m / 60)}시간 ` : ''}${m 
 // 불이 켜져 있는지. m은 0시부터 센 분, h는 [켜는 시, 끄는 시]
 export function lit(m, h) { const [a, b] = h.map((x) => Math.round(x * 60)); return m < a ? { on: false, big: '아직 안 켜져요', sub: `${left(a - m)} 뒤에 켜져요` } : m >= b ? { on: false, big: '꺼졌어요', sub: `${clockText(b)}에 꺼졌어요` } : { on: true, big: '켜졌어요', sub: `${clockText(b)}까지 켜 둬요` }; }
 export { md };
+// 축제 이름 옆에 언제인지 짐작할 말(달, 날짜, 계절)이 있는지. 길어서 잘린 줄은 적었다고 본다
+export const TIMED = /\d{1,2}\s?월|\d{1,2}[./]\d{1,2}|봄|여름|가을|겨울철|연말|…$/;
